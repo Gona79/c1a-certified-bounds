@@ -1,0 +1,2631 @@
+{
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "modules": {
+    "BesselEnergia": {
+      "code": 0,
+      "seconds": 4.686,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 4.665,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "CertificadorBranchAndBound": {
+      "code": 0,
+      "seconds": 7.223,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 6.86,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "CertificadosInferiores": {
+      "code": 0,
+      "seconds": 38.156,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 38.131,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "CertificadosSuperiores": {
+      "code": 0,
+      "seconds": 48.158,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 46.623,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "CierreEnergia": {
+      "code": 0,
+      "seconds": 4.487,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 4.414,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "CorcheteFrontera": {
+      "code": 0,
+      "seconds": 4.856,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 4.881,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "CotaInferiorFrontera": {
+      "code": 0,
+      "seconds": 94.39,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 110.876,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "ErrorSoporte": {
+      "code": 0,
+      "seconds": 5.291,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 5.028,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "IntegralesHiperbolicas": {
+      "code": 0,
+      "seconds": 6.292,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 6.318,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "Kronecker": {
+      "code": 0,
+      "seconds": 5.137,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 5.131,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "KroneckerConvolucion": {
+      "code": 0,
+      "seconds": 5.984,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 5.982,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "MargenesFrontera": {
+      "code": 0,
+      "seconds": 4.18,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 4.28,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "NucleoTiendas": {
+      "code": 0,
+      "seconds": 7.626,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 33.263,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "ParsevalAutoconv": {
+      "code": 0,
+      "seconds": 68.225,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 6.299,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "ParticionNBin": {
+      "code": 0,
+      "seconds": 7.336,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 6.996,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "Reproduccion": {
+      "code": 0,
+      "seconds": 6.542,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 6.527,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "SchurEnergia": {
+      "code": 0,
+      "seconds": 5.008,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 4.993,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "Truncacion": {
+      "code": 0,
+      "seconds": 5.004,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 5.033,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "VerificadorInferior": {
+      "code": 0,
+      "seconds": 18.466,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 18.238,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "VerificadorRapido": {
+      "code": 0,
+      "seconds": 5.015,
+      "stdout": "",
+      "stderr": "",
+      "verifier": {
+        "compila": true,
+        "aprobable": true,
+        "estado": "valido",
+        "codigo": 0,
+        "duracion_seg": 4.971,
+        "usa_sorry": false,
+        "axiomas": {},
+        "stdout": "",
+        "stderr": ""
+      }
+    }
+  },
+  "inventory": {
+    "P01": {
+      "modules": [
+        "MathlibLab/P01/Definiciones.lean",
+        "MathlibLab/P01/Extremos.lean",
+        "MathlibLab/P01/Integrales.lean",
+        "MathlibLab/P01/Propiedades.lean"
+      ],
+      "theorems": [
+        "P01.derivative",
+        "P01.maximizer_mem_Ioo",
+        "P01.continuous_f",
+        "P01.pos_interior",
+        "P01.strictMonoOn_left",
+        "P01.strictAntiOn_right",
+        "P01.global_max",
+        "P01.unique_max",
+        "P01.max_height",
+        "P01.f_eq_sub_pow",
+        "P01.integral_f",
+        "P01.q_nonneg",
+        "P01.integral_q",
+        "P01.nonneg",
+        "P01.zero_left",
+        "P01.zero_right",
+        "P01.antitone_param",
+        "P01.antitone_param_le"
+      ]
+    },
+    "P02": {
+      "modules": [
+        "MathlibLab/P02/Invariancia.lean",
+        "MathlibLab/P02/Modelo.lean",
+        "MathlibLab/P02/Periodicidad.lean",
+        "MathlibLab/P02/Perturbaciones.lean",
+        "MathlibLab/P02/PuntosFijos.lean"
+      ],
+      "theorems": [
+        "P02.logistic_eq_mul_f1",
+        "P02.logistic_invariant",
+        "P02.orbit_invariant",
+        "P02.not_invariant_r5",
+        "P02.orbit_succ",
+        "P02.orbit_zero",
+        "P02.logistic_derivative",
+        "P02.logistic_deriv_zero",
+        "P02.logistic_deriv_fixed_nonzero",
+        "P02.second_iter_factor",
+        "P02.period2_cycle_r_7_2",
+        "P02.orbit_period2_r_7_2",
+        "P02.perturbation_exact",
+        "P02.linear_superposition",
+        "P02.linearResp_superposition",
+        "P02.linearResp_closed_form",
+        "P02.fixed_zero",
+        "P02.fixed_nonzero_candidate",
+        "P02.fixed_classification",
+        "P02.orbit_geom_bound"
+      ]
+    },
+    "P03": {
+      "modules": [
+        "MathlibLab/P03/Convolucion.lean",
+        "MathlibLab/P03/Impulsos.lean",
+        "MathlibLab/P03/IntegracionP03.lean",
+        "MathlibLab/P03/SistemasLineales.lean"
+      ],
+      "theorems": [
+        "P03.step_eq_linearResp",
+        "P03.step_closed_form",
+        "P03.step_eq_discreteConv",
+        "P03.discreteConv_add_right",
+        "P03.discreteConv_smul_right",
+        "P03.pulse_area_algebra",
+        "P03.pulse_pos",
+        "P03.pulse_nonneg",
+        "P03.pulse_integral",
+        "P03.dirac_integral",
+        "P03.p01_tail_moment",
+        "P03.Integracion.zoh_closed_form",
+        "P03.homogeneous_initial",
+        "P03.homogeneous_derivative",
+        "P03.homogeneous_ode",
+        "P03.constInputSol_initial",
+        "P03.constInputSol_hasDerivAt",
+        "P03.constInputSol_ode",
+        "P03.ode_superposition",
+        "P03.not_all_sq_neg",
+        "P03.unstable_neg_a"
+      ]
+    },
+    "P04": {
+      "modules": [
+        "MathlibLab/P04/ConvolucionDiscreta.lean",
+        "MathlibLab/P04/Filtros.lean"
+      ],
+      "theorems": [
+        "P04.conv_zero_index",
+        "P04.conv_nonneg",
+        "P04.conv_comm",
+        "P04.conv_impulse_left",
+        "P04.conv_impulse_right",
+        "P04.conv_add_left",
+        "P04.conv_add_right",
+        "P04.conv_smul_left",
+        "P04.conv_smul_right",
+        "P04.conv_eq_zero_of_support",
+        "P04.conv_assoc",
+        "P04.conv_sum_eq_mul_sum",
+        "P04.abs_conv_le",
+        "P04.not_conv_impulse_zero",
+        "P04.Filtros.conv_seq123_seq2m1",
+        "P04.Filtros.movingAvg3_const",
+        "P04.Filtros.diffKernel_const"
+      ]
+    },
+    "P05": {
+      "modules": [
+        "MathlibLab/P05/EjemplosProb.lean",
+        "MathlibLab/P05/ProbabilidadDiscreta.lean"
+      ],
+      "theorems": [
+        "P05.Ejemplos.diePMF_isPMF",
+        "P05.Ejemplos.diePMF_moments",
+        "P05.Ejemplos.twoDice_pmf_table",
+        "P05.Ejemplos.twoDice_moments",
+        "P05.Ejemplos.bernPMF_isPMF",
+        "P05.Ejemplos.bern_step_conv",
+        "P05.Ejemplos.bern_step_isPMF",
+        "P05.Ejemplos.bern_moments",
+        "P05.Ejemplos.doubledDiePMF_isPMF",
+        "P05.Ejemplos.doubledDie_odd_zero",
+        "P05.Ejemplos.doubledDie_variance_ne_indep",
+        "P05.joint_mass",
+        "P05.joint_nonneg",
+        "P05.extZero_nonneg",
+        "P05.extZero_eq_zero",
+        "P05.sum_extZero_range",
+        "P05.convPMF_isPMF",
+        "P05.convPMF_eq_diag_sum",
+        "P05.sum_convPMF_mul",
+        "P05.expect_conv",
+        "P05.secondMoment_conv",
+        "P05.variance_conv"
+      ]
+    },
+    "P06": {
+      "modules": [
+        "MathlibLab/P06/DFTAbstracta.lean",
+        "MathlibLab/P06/EjemplosDFT.lean"
+      ],
+      "theorems": [
+        "P06.sum_translate",
+        "P06.circ_comm",
+        "P06.circ_impulse_left",
+        "P06.circ_impulse_right",
+        "P06.circ_add_left",
+        "P06.circ_add_right",
+        "P06.circ_smul_left",
+        "P06.circ_smul_right",
+        "P06.spectral_conv",
+        "P06.spectral_one",
+        "P06.circ_sum_eq_mul_sum",
+        "P06.circ_char_eigen",
+        "P06.Ejemplos.chi2_mul",
+        "P06.Ejemplos.dft2_eval",
+        "P06.Ejemplos.dft2_inv",
+        "P06.Ejemplos.dft2_conv_spec",
+        "P06.Ejemplos.chi4_mul",
+        "P06.Ejemplos.dft4_impulse",
+        "P06.Ejemplos.dft4_const",
+        "P06.Ejemplos.dft4_conv_spec",
+        "P06.Ejemplos.linear_seq11",
+        "P06.Ejemplos.aliasing_N2_vs_linear",
+        "P06.Ejemplos.zero_padding_N3_matches_linear"
+      ]
+    },
+    "P07": {
+      "modules": [
+        "MathlibLab/P07/ApproxIdentity.lean",
+        "MathlibLab/P07/EjemplosSuavizado.lean",
+        "MathlibLab/P07/Nucleos.lean"
+      ],
+      "theorems": [
+        "P07.smooth_const",
+        "P07.smooth_add",
+        "P07.smooth_smul",
+        "P07.smooth_nonneg",
+        "P07.smooth_mono",
+        "P07.smooth_bounds",
+        "P07.smooth_sub",
+        "P07.smooth_error_weighted",
+        "P07.smooth_error",
+        "P07.smooth_lipschitz_moment",
+        "P07.smooth_lipschitz_radius",
+        "P07.smooth_affine",
+        "P07.Ejemplos.symmetric_affine",
+        "P07.Ejemplos.symmetric_square",
+        "P07.Ejemplos.unnormalized_constant",
+        "P07.Ejemplos.negative_weight",
+        "P07.rectangular_nonneg",
+        "P07.rectangular_integral"
+      ]
+    },
+    "P08": {
+      "modules": [
+        "MathlibLab/P08/EjemplosImagenes.lean",
+        "MathlibLab/P08/Espectro.lean",
+        "MathlibLab/P08/IntegracionP08.lean",
+        "MathlibLab/P08/SpatialConvolution.lean"
+      ],
+      "theorems": [
+        "P08.Ejemplos.orientation",
+        "P08.Ejemplos.zero_corner",
+        "P08.Ejemplos.zero_interior",
+        "P08.Ejemplos.zero_not_constant",
+        "P08.spectral2_iterated",
+        "P08.sum_translate_axes",
+        "P08.spectral2_conv",
+        "P08.Integracion.binomial_mass",
+        "P08.Integracion.horizontal_error",
+        "P08.Integracion.filtered_error",
+        "P08.sum_translate",
+        "P08.conv2_comm",
+        "P08.impulse_left",
+        "P08.impulse_right",
+        "P08.conv2_add",
+        "P08.conv2_smul",
+        "P08.conv2_add_kernel",
+        "P08.conv2_smul_kernel",
+        "P08.conv2_translate",
+        "P08.constant_image",
+        "P08.conv2_sum",
+        "P08.mass_preserved",
+        "P08.corr2_eq_flip",
+        "P08.separable",
+        "P08.positive_image",
+        "P08.image_bounds",
+        "P08.abs_conv2_le",
+        "P08.nonexpansive"
+      ]
+    },
+    "P09": {
+      "modules": [
+        "MathlibLab/P09/Autoconvolucion.lean",
+        "MathlibLab/P09/EscalamientoContinuo.lean",
+        "MathlibLab/P09/InterfazP10.lean"
+      ],
+      "theorems": [
+        "P09.autoconv_smul",
+        "P09.autoconv_add",
+        "P09.autoconv_impulse",
+        "P09.autoconv_zero",
+        "P09.autoconv_nonneg",
+        "P09.autoconv_eq_zero_of_support",
+        "P09.autoconv_sum_eq_sq",
+        "P09.autoconv_pmf_sum_one",
+        "P09.conv_symm",
+        "P09.autoconv_symm",
+        "P09.autocorrFin_symm",
+        "P09.control_13_23_autoconv",
+        "P09.control_13_23_autocorr",
+        "P09.autoconv_ne_autocorr",
+        "P09.signed_weights_not_nonneg",
+        "P09.Continuo.integral_scaleMass",
+        "P09.Continuo.convCont_scaleMass",
+        "P09.Continuo.autoconvCont_scaleMass",
+        "P09.Continuo.convCont_support_subset",
+        "P09.InterfazP10.ratWeight_isPMF",
+        "P09.InterfazP10.autoconv_ratWeight_eq",
+        "P09.InterfazP10.peak_bound_of_int_cert",
+        "P09.InterfazP10.control_peak_1_2_D3",
+        "P09.InterfazP10.stepFn_nonneg",
+        "P09.InterfazP10.stepFn_eq_zero_of_lt_zero",
+        "P09.InterfazP10.stepFn_eq_zero_of_one_le",
+        "P09.InterfazP10.integral_stepFn"
+      ]
+    },
+    "P10": {
+      "modules": [
+        "MathlibLab/P10/OptimosYCertificados.lean",
+        "MathlibLab/P10/PuenteEscalonado.lean"
+      ],
+      "theorems": [
+        "P10.Certificados.opt_N2_lower_bound",
+        "P10.Certificados.opt_N2_global_min",
+        "P10.Certificados.cert_continuo_uniforme_N2",
+        "P10.Certificados.cert_continuo_optimo_N2",
+        "P10.Certificados.cert_continuo_N4",
+        "P10.Certificados.cert_continuo_N8",
+        "P10.Certificados.cert_continuo_N16",
+        "P10.autoconv_fin_nonneg",
+        "P10.autoconv_fin_sum_one",
+        "P10.convCont_indicator_Ico",
+        "P10.convCont_stepFn_eq_sum_hat",
+        "P10.convCont_stepFn_at_node",
+        "P10.sum_hat_le_one",
+        "P10.convCont_stepFn_le_of_bound",
+        "P10.realAutoconv_cast_eq",
+        "P10.continuous_peak_cert_sound"
+      ]
+    },
+    "P11": {
+      "modules": [
+        "MathlibLab/P11/CotaNoTrivial.lean",
+        "MathlibLab/P11/DesigualdadesBasicas.lean"
+      ],
+      "theorems": [
+        "P11.CotaNoTrivial.three_bin_algebraic_13_25",
+        "P11.CotaNoTrivial.autoconv_lower_bound_13_25",
+        "P11.CotaNoTrivial.autoconv_eLpNorm_ge_13_25",
+        "P11.CotaNoTrivial.stepFn_admissible_of_pmf",
+        "P11.CotaNoTrivial.certified_bracket_P10_P11",
+        "P11.discrete_lower_bound",
+        "P11.discrete_scaled_lower_bound",
+        "P11.convCont_eq_convolution",
+        "P11.integrable_convCont",
+        "P11.integral_convCont",
+        "P11.convCont_nonneg",
+        "P11.bound_ge_half_of_mass_one_support_two",
+        "P11.eLpNorm_ge_half_of_mass_one_support_two",
+        "P11.autoconv_lower_bound_half",
+        "P11.autoconv_eLpNorm_ge_half",
+        "P11.uniformDensity_admissible",
+        "P11.uniform_autoconv_eq_tent",
+        "P11.uniform_autoconv_peak_one",
+        "P11.young_l1_linf_discrete",
+        "P11.young_l1_linf_cont",
+        "P11.unnormalized_invalidates_F02"
+      ]
+    },
+    "P12": {
+      "modules": [
+        "MathlibLab/P12/BesselEnergia.lean",
+        "MathlibLab/P12/CertificadorBranchAndBound.lean",
+        "MathlibLab/P12/CertificadosInferiores.lean",
+        "MathlibLab/P12/CertificadosSuperiores.lean",
+        "MathlibLab/P12/CierreEnergia.lean",
+        "MathlibLab/P12/CorcheteFrontera.lean",
+        "MathlibLab/P12/CotaInferiorFrontera.lean",
+        "MathlibLab/P12/ErrorSoporte.lean",
+        "MathlibLab/P12/IntegralesHiperbolicas.lean",
+        "MathlibLab/P12/Kronecker.lean",
+        "MathlibLab/P12/KroneckerConvolucion.lean",
+        "MathlibLab/P12/MargenesFrontera.lean",
+        "MathlibLab/P12/NucleoTiendas.lean",
+        "MathlibLab/P12/ParsevalAutoconv.lean",
+        "MathlibLab/P12/ParticionNBin.lean",
+        "MathlibLab/P12/Reproduccion.lean",
+        "MathlibLab/P12/SchurEnergia.lean",
+        "MathlibLab/P12/Truncacion.lean",
+        "MathlibLab/P12/VerificadorInferior.lean",
+        "MathlibLab/P12/VerificadorRapido.lean"
+      ],
+      "theorems": [
+        "P12.BesselEnergia.centered_pairing_sq_le",
+        "P12.BranchAndBound.checkTree_sound",
+        "P12.BranchAndBound.lower_bound_of_certTree",
+        "P12.BranchAndBound.eLpNorm_lower_bound_of_certTree",
+        "P12.CertificadosInferiores.autoconv_lower_bound_11_20",
+        "P12.CertificadosInferiores.autoconv_lower_bound_57_100",
+        "P12.CertificadosInferiores.autoconv_eLpNorm_ge_57_100",
+        "P12.CertificadosSuperiores.cert_continuo_N32_frontera",
+        "P12.CertificadosSuperiores.cert_continuo_N64_frontera",
+        "P12.CertificadosSuperiores.cert_continuo_N128_frontera",
+        "P12.CertificadosSuperiores.cert_continuo_N256_frontera",
+        "P12.CertificadosSuperiores.cert_continuo_N512_frontera",
+        "P12.CierreEnergia.lower_bound_of_energy",
+        "P12.Frontera.certified_bracket_P12",
+        "P12.Frontera.mejora_estricta_sobre_P10_P11_y_MO2009",
+        "P12.Frontera.exists_admissible_below_MO2009",
+        "P12.CotaInferiorFrontera.autoconv_lower_bound_13116928",
+        "P12.CotaInferiorFrontera.autoconv_lower_bound_S_13116928",
+        "P12.CotaInferiorFrontera.autoconv_eLpNorm_ge_13116928",
+        "P12.ErrorSoporte.integral_abs_le_length",
+        "P12.ErrorSoporte.autoconv_supported_bound",
+        "P12.ErrorSoporte.discretization_error_half",
+        "P12.IntegralesHiperbolicas.integral_tent_eq_one",
+        "P12.IntegralesHiperbolicas.integral_tent_mul_tent",
+        "P12.IntegralesHiperbolicas.integral_cosh_16",
+        "P12.IntegralesHiperbolicas.integral_cosh_16_sq",
+        "P12.IntegralesHiperbolicas.integral_tent_mul_cosh_16",
+        "P12.IntegralesHiperbolicas.coshPartialQ_le_cosh",
+        "P12.IntegralesHiperbolicas.sinhPartialQ_le_sinh",
+        "P12.IntegralesHiperbolicas.cosh_le_coshUpperQ",
+        "P12.IntegralesHiperbolicas.sinh_le_sinhUpperQ",
+        "P12.Kronecker.digit_mod",
+        "P12.Kronecker.digit_div",
+        "P12.Kronecker.digit_zero",
+        "P12.Kronecker.chk_sound",
+        "P12.Kronecker.dsum_le",
+        "P12.Kronecker.sum_digit_pow",
+        "P12.Kronecker.digit_of_sum",
+        "P12.Kronecker.sq_pack",
+        "P12.Kronecker.conv_le",
+        "P12.Kronecker.kron_cert",
+        "P12.Kronecker.conv_eq_intAutoconv",
+        "P12.Kronecker.exists_admissible_of_packed",
+        "P12.KroneckerConvolucion.evalPoly_append",
+        "P12.KroneckerConvolucion.evalPoly_lt_pow",
+        "P12.KroneckerConvolucion.packFast_eq_evalPoly",
+        "P12.KroneckerConvolucion.unpackTree_evalPoly",
+        "P12.KroneckerConvolucion.evalPoly_eq_sum",
+        "P12.KroneckerConvolucion.evalPoly_mul_eq_listConv",
+        "P12.KroneckerConvolucion.kronecker_conv_eq",
+        "P12.KroneckerConvolucion.kronecker_conv_slice_eq",
+        "P12.KroneckerConvolucion.getD_le_maxList",
+        "P12.KroneckerConvolucion.convCoeff_le_mul_max",
+        "P12.KroneckerConvolucion.strictlyDescLe_all_le",
+        "P12.KroneckerConvolucion.buildKn_eq_spec",
+        "P12.KroneckerConvolucion.cosh_le_coshPolyNum",
+        "P12.MargenesFrontera.lower_improves_reference",
+        "P12.MargenesFrontera.upper_improves_reference",
+        "P12.MargenesFrontera.lower_from_enclosures",
+        "P12.NucleoTiendas.tent_nonneg",
+        "P12.NucleoTiendas.tent_even",
+        "P12.NucleoTiendas.tent_eq_zero_of_le",
+        "P12.NucleoTiendas.tent_continuous",
+        "P12.NucleoTiendas.tentMix_nonneg",
+        "P12.NucleoTiendas.tentMix_even",
+        "P12.NucleoTiendas.tentMix_continuous",
+        "P12.NucleoTiendas.tentMix_support_half",
+        "P12.NucleoTiendas.integral_box_mul_box",
+        "P12.NucleoTiendas.integrable_box",
+        "P12.NucleoTiendas.integrable_symBox",
+        "P12.NucleoTiendas.integral_symBox_mul",
+        "P12.NucleoTiendas.gram_nonneg_single_tent",
+        "P12.NucleoTiendas.pairing_autocorr_cosh_le",
+        "P12.NucleoTiendas.gram_nonneg_tentMix",
+        "P12.NucleoTiendas.pairing_symKernel_eq",
+        "P12.NucleoTiendas.pairing_autoconv_le",
+        "P12.NucleoTiendas.tent_interp",
+        "P12.NucleoTiendas.cosh_le_secant",
+        "P12.NucleoTiendas.potential_interp_grid",
+        "P12.NucleoTiendas.potential_dom_on_quarter",
+        "P12.ParsevalAutoconv.autocorrCont_eq",
+        "P12.ParsevalAutoconv.integrable_autocorrCont",
+        "P12.ParsevalAutoconv.integral_autocorrCont",
+        "P12.ParsevalAutoconv.autocorrCont_nonneg",
+        "P12.ParsevalAutoconv.autocorrCont_support_half",
+        "P12.ParsevalAutoconv.autoconvCont_support_half",
+        "P12.ParsevalAutoconv.lintegral_sq_autoconv_eq_autocorr",
+        "P12.ParsevalAutoconv.integral_sq_autocorr_le",
+        "P12.ParsevalAutoconv.autocorr_pairing_variance_le",
+        "P12.ParsevalAutoconv.lower_bound_admissible_of_centered",
+        "P12.ParticionNBin.piece_integrable",
+        "P12.ParticionNBin.piece_nonneg",
+        "P12.ParticionNBin.piece_support",
+        "P12.ParticionNBin.sum_piece_eq",
+        "P12.ParticionNBin.binMass_nonneg",
+        "P12.ParticionNBin.sum_binMass_eq_one",
+        "P12.ParticionNBin.nbin_interval_bound",
+        "P12.ParticionNBin.reflectFn_admissible",
+        "P12.ParticionNBin.convCont_reflectFn",
+        "P12.ParticionNBin.convCont_reflectFn_le_ae",
+        "P12.ParticionNBin.binMass_reflectFn",
+        "P12.Reproduccion.density_admissible",
+        "P12.Reproduccion.published_continuous",
+        "P12.Reproduccion.published_below_pi_quarter",
+        "P12.Reproduccion.inherited32_continuous",
+        "P12.Reproduccion.certified_bracket",
+        "P12.SchurEnergia.energy_lower_of_gram",
+        "P12.Truncacion.lower_bound_of_memLp_two",
+        "P12.VerificadorInferior.lower_bound_of_cert",
+        "P12.VerificadorInferior.eLpNorm_lower_bound_of_cert",
+        "P12.VerificadorRapido.getZero_polyMul",
+        "P12.VerificadorRapido.getZero_polyMul_eq_intAutoconv",
+        "P12.VerificadorRapido.sum_vecOfList_eq_list_sum",
+        "P12.VerificadorRapido.checkUpperCert_sound"
+      ]
+    }
+  },
+  "source_hashes": {
+    "MathlibLab/P01/Definiciones.lean": "dfc411ca29266f41e17898da871d9ea27e18eb8a350687e7ecf57c6fa74f84a1",
+    "MathlibLab/P01/Extremos.lean": "dba8d067c68a83e64d63258818e2f1d74e7b5e08b3ca4094afa6f535de4cf5e3",
+    "MathlibLab/P01/Integrales.lean": "3ea4abdf832a88fe1897f0f72371bd4b12e0ac0f8593d6d6e070116f03c17919",
+    "MathlibLab/P01/Propiedades.lean": "9bc680c86875ab835088901aff447cbcdfc50fc4ef6a6eb1698eff1fd5f6dca1",
+    "MathlibLab/P02/Invariancia.lean": "84041724342a67c524f4dd51245d7205a389cc4ec0a29a533e3da7ef7446becb",
+    "MathlibLab/P02/Modelo.lean": "2b237cff93f6345bb8b012fa99d9afdbdf5051279283a3d06fb667fb12272fed",
+    "MathlibLab/P02/Periodicidad.lean": "7f7bf82336b180105ae726ce80b31266772153287a149bb9d74eda0090d12471",
+    "MathlibLab/P02/Perturbaciones.lean": "1522bbcd131430466c2ac2bc3a8da55ae5ade63129ab7c4614417522402dea85",
+    "MathlibLab/P02/PuntosFijos.lean": "26631634f4a8b17f9bbe16d461cd70f16807e171d5d8779180e1124dd63de24e",
+    "MathlibLab/P03/Convolucion.lean": "a598e3a3dbe87a1498ec01170262851f75475e5bf506458f8d39def43b1a23fe",
+    "MathlibLab/P03/Impulsos.lean": "55df861a4d5241c2440cad1514cb026b233bd29a909f4fb4fb7422a97c9ae2eb",
+    "MathlibLab/P03/IntegracionP03.lean": "f2e0294203526ed509ec42aa03a579ded0fa7191ebdc1b063479b951df884d94",
+    "MathlibLab/P03/SistemasLineales.lean": "0f13592add83d93abdd70cd223fe580628020f1f5f37c3f430395db0bd97b27c",
+    "MathlibLab/P04/ConvolucionDiscreta.lean": "c75392172c1802a10f24758e2ec2cb3b2b834925b7ddca07c8d91272f741c06e",
+    "MathlibLab/P04/Filtros.lean": "50e04948233d3306b1e646c6615bbeead84b84eea0fb285c22b347289f1baf5b",
+    "MathlibLab/P05/EjemplosProb.lean": "22b5d019bda0c0c5b07b582343f6094699f11501a242ef23c8783040b875cfe1",
+    "MathlibLab/P05/ProbabilidadDiscreta.lean": "80b6b37cdc59698ed6589dfed5312bacec1206b7bb4366eb25f4555560ffd288",
+    "MathlibLab/P06/DFTAbstracta.lean": "fe4dc598104645e50698ff4f3394f07ff8d43732228102d397c52df8865648c5",
+    "MathlibLab/P06/EjemplosDFT.lean": "9f18a0c2d43ebcef838017ad13eeae65e8acaade173064082fd23c2caf14cf87",
+    "MathlibLab/P07/ApproxIdentity.lean": "6ca6e8747b32960d31012441c3f2e79e471349d14d00ac4f052e70489a5173aa",
+    "MathlibLab/P07/EjemplosSuavizado.lean": "a2ca8dcd441df62b4308f223bbd65816568f15b07f835c9d35e35acbcb94e22b",
+    "MathlibLab/P07/Nucleos.lean": "50a71d233ebadfe1680740ee453ab0df30b75c171a5bc9ff0b56b1d8fd5ac9f2",
+    "MathlibLab/P08/EjemplosImagenes.lean": "8aeab056fc2d877685da61441e9b6ea2685252fc291ff31ca766440b4462a4ac",
+    "MathlibLab/P08/Espectro.lean": "fc927c5b628707d427df04104317868d1d45a28c54896f82d1bd075d0e9deecd",
+    "MathlibLab/P08/IntegracionP08.lean": "e451f3510714312e1921dc0bf802805e9f08b8a7950be75835a05945b64f0092",
+    "MathlibLab/P08/SpatialConvolution.lean": "e8b3e2160de5ec1072ed4bede3c87ef451cb1093aa4a091f293bcec19e424172",
+    "MathlibLab/P09/Autoconvolucion.lean": "ff59a9894955964d375d05b0a4526f3658dc434e02fa7299644b3e0f4d909742",
+    "MathlibLab/P09/EscalamientoContinuo.lean": "1bcf2c57bce7929f6e17562e6339c54eb57e06723b9a869a8ba3b80bf2b286ee",
+    "MathlibLab/P09/InterfazP10.lean": "6fa38c48e8aac3ba15bdb5d5dac3641b30eddcb77fa9e417eff80b0123dbbd5a",
+    "MathlibLab/P10/OptimosYCertificados.lean": "998d6c65b6b71852d64bf2bc9cbd2d9f748ebe51529dad5af86c882a3c8c1114",
+    "MathlibLab/P10/PuenteEscalonado.lean": "2a0875ab2331fb54296bac2ae6f5534839c2c6d8950b26ddeeec53d71d0a61ff",
+    "MathlibLab/P11/CotaNoTrivial.lean": "8b5c94b97a40806989181d9c894b51f2e232602e5bae5d4e61a65166ca1b310a",
+    "MathlibLab/P11/DesigualdadesBasicas.lean": "082ff54e001bd5044d86ea8890d46a9402d3a464ce89d6ef7eb14f496ea8751c",
+    "MathlibLab/P12/BesselEnergia.lean": "5d42989e045e08c6bcb73b4c8e45025c891e7f4987421334b7fbabf4919e97ab",
+    "MathlibLab/P12/CertificadorBranchAndBound.lean": "7e24e59169856428df9fe02615992e0ab5417a84e9c719786c96b7da29f4bbe1",
+    "MathlibLab/P12/CertificadosInferiores.lean": "48c7dae11cded1cb1108a1349ff9796291c684fe0df34ccc9340e7810d98392e",
+    "MathlibLab/P12/CertificadosSuperiores.lean": "5902d67881f2b799ca5cc9f1fe535d701bfc3353cfd62f10faca85859f4772cd",
+    "MathlibLab/P12/CierreEnergia.lean": "1fd8811787186d398683d7f31eb59f1964bf0785a78961c321ff0f7a36da113d",
+    "MathlibLab/P12/CorcheteFrontera.lean": "f5a3a77766b54f5e48c34905bd7b014178a807f3ac0dc9d2266216075ff91082",
+    "MathlibLab/P12/CotaInferiorFrontera.lean": "238c9050e8fedae53a235ce7df0363957561fc2cd12bd0b8ac3295497dfc35f8",
+    "MathlibLab/P12/ErrorSoporte.lean": "cb03187bd97ca004092a6fd8916f5d5104d58923b876db4619e4b166cb07ca4a",
+    "MathlibLab/P12/IntegralesHiperbolicas.lean": "b0a8ecc34c2231e36475e8d5e3e5d9186a954d2eba270ba97895e65c35876c19",
+    "MathlibLab/P12/Kronecker.lean": "fb7d6c012f2ef6316b3ac6d424f721816ab43ad141600393cc72e2eb57027857",
+    "MathlibLab/P12/KroneckerConvolucion.lean": "c8fd42800bcf46b498fd8c49ce83900d461c738fb94b5ca6a42739c09f4a48b4",
+    "MathlibLab/P12/MargenesFrontera.lean": "cdb90a7f4b21ef3e965a7aeeb977f8b94083cdfb07e59ca7423acde54281f943",
+    "MathlibLab/P12/NucleoTiendas.lean": "f104ad56973006f43403569294bc733feddf22b7b8b3879d61ff91961eaf59a1",
+    "MathlibLab/P12/ParsevalAutoconv.lean": "668d069e87df2a261ecae8670f454da9dd884a4022eddbdc57a83d1e107665fe",
+    "MathlibLab/P12/ParticionNBin.lean": "2976eb241de1f16f0fece7d8a9d8fedf8ff4d4c9e223072aa970af975ed65678",
+    "MathlibLab/P12/Reproduccion.lean": "f549b55fabc7aab4b1eba9919894c7ed4649d6da73071d6df0475d2c7029c9a7",
+    "MathlibLab/P12/SchurEnergia.lean": "90dc3d8b0b65b0f0ed2d174653ef841a7c9f387780bef42488c94d27974b2766",
+    "MathlibLab/P12/Truncacion.lean": "c03fa2ad8f7ef717faeab34ddf4c42ae5e15d743790e7a2eee4f3c43d2a30f00",
+    "MathlibLab/P12/VerificadorInferior.lean": "6c1545226326421ad3b5fb4ffba6718b9b75cd80e8cd4647eb6bb57bba414c8b",
+    "MathlibLab/P12/VerificadorRapido.lean": "9aca0db97f19aca9730976f5f79b8268957171e3c40f47fd4d1d30784b539a58"
+  },
+  "build": {
+    "code": 0,
+    "seconds": 3.649,
+    "stdout": "Build completed successfully (6315 jobs).\n",
+    "stderr": ""
+  },
+  "root": {
+    "code": 0,
+    "seconds": 4.839,
+    "stdout": "",
+    "stderr": ""
+  },
+  "axioms": {
+    "P01.derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.maximizer_mem_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.continuous_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.pos_interior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.strictMonoOn_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.strictAntiOn_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.global_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.unique_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.max_height": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.f_eq_sub_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.integral_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.q_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.integral_q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.zero_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.zero_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.antitone_param": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P01.antitone_param_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.logistic_eq_mul_f1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.logistic_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.orbit_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.not_invariant_r5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.orbit_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.orbit_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.logistic_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.logistic_deriv_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.logistic_deriv_fixed_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.second_iter_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.period2_cycle_r_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.orbit_period2_r_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.perturbation_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.linear_superposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.linearResp_superposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.linearResp_closed_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.fixed_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.fixed_nonzero_candidate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.fixed_classification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P02.orbit_geom_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.step_eq_linearResp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.step_closed_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.step_eq_discreteConv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.discreteConv_add_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.discreteConv_smul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.pulse_area_algebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.pulse_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.pulse_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.pulse_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.dirac_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.p01_tail_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.Integracion.zoh_closed_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.homogeneous_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.homogeneous_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.homogeneous_ode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.constInputSol_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.constInputSol_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.constInputSol_ode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.ode_superposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.not_all_sq_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P03.unstable_neg_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_zero_index": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_impulse_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_impulse_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_add_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_add_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_smul_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_smul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_eq_zero_of_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.conv_sum_eq_mul_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.abs_conv_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.not_conv_impulse_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.Filtros.conv_seq123_seq2m1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.Filtros.movingAvg3_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P04.Filtros.diffKernel_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.diePMF_isPMF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.diePMF_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.twoDice_pmf_table": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.twoDice_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.bernPMF_isPMF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.bern_step_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.bern_step_isPMF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.bern_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.doubledDiePMF_isPMF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.doubledDie_odd_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.Ejemplos.doubledDie_variance_ne_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.joint_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.joint_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.extZero_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.extZero_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.sum_extZero_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.convPMF_isPMF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.convPMF_eq_diag_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.sum_convPMF_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.expect_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.secondMoment_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P05.variance_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.sum_translate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.circ_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.circ_impulse_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.circ_impulse_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.circ_add_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.circ_add_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.circ_smul_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.circ_smul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.spectral_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.spectral_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.circ_sum_eq_mul_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.circ_char_eigen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.chi2_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.dft2_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.dft2_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.dft2_conv_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.chi4_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.dft4_impulse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.dft4_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.dft4_conv_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.linear_seq11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.aliasing_N2_vs_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P06.Ejemplos.zero_padding_N3_matches_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_error_weighted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_lipschitz_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_lipschitz_radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.smooth_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.Ejemplos.symmetric_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.Ejemplos.symmetric_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.Ejemplos.unnormalized_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.Ejemplos.negative_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.rectangular_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P07.rectangular_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.Ejemplos.orientation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.Ejemplos.zero_corner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.Ejemplos.zero_interior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.Ejemplos.zero_not_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.spectral2_iterated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.sum_translate_axes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.spectral2_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.Integracion.binomial_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.Integracion.horizontal_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.Integracion.filtered_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.sum_translate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.conv2_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.impulse_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.impulse_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.conv2_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.conv2_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.conv2_add_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.conv2_smul_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.conv2_translate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.constant_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.conv2_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.mass_preserved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.corr2_eq_flip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.separable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.positive_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.image_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.abs_conv2_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P08.nonexpansive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autoconv_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autoconv_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autoconv_impulse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autoconv_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autoconv_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autoconv_eq_zero_of_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autoconv_sum_eq_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autoconv_pmf_sum_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.conv_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autoconv_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autocorrFin_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.control_13_23_autoconv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.control_13_23_autocorr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.autoconv_ne_autocorr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.signed_weights_not_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.Continuo.integral_scaleMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.Continuo.convCont_scaleMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.Continuo.autoconvCont_scaleMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.Continuo.convCont_support_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.InterfazP10.ratWeight_isPMF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.InterfazP10.autoconv_ratWeight_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.InterfazP10.peak_bound_of_int_cert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.InterfazP10.control_peak_1_2_D3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.InterfazP10.stepFn_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.InterfazP10.stepFn_eq_zero_of_lt_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.InterfazP10.stepFn_eq_zero_of_one_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P09.InterfazP10.integral_stepFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.Certificados.opt_N2_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.Certificados.opt_N2_global_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.Certificados.cert_continuo_uniforme_N2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.Certificados.cert_continuo_optimo_N2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.Certificados.cert_continuo_N4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.Certificados.cert_continuo_N8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.Certificados.cert_continuo_N16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.autoconv_fin_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.autoconv_fin_sum_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.convCont_indicator_Ico": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.convCont_stepFn_eq_sum_hat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.convCont_stepFn_at_node": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.sum_hat_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.convCont_stepFn_le_of_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.realAutoconv_cast_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P10.continuous_peak_cert_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.CotaNoTrivial.three_bin_algebraic_13_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.CotaNoTrivial.autoconv_lower_bound_13_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.CotaNoTrivial.autoconv_eLpNorm_ge_13_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.CotaNoTrivial.stepFn_admissible_of_pmf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.CotaNoTrivial.certified_bracket_P10_P11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.discrete_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.discrete_scaled_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.convCont_eq_convolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.integrable_convCont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.integral_convCont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.convCont_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.bound_ge_half_of_mass_one_support_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.eLpNorm_ge_half_of_mass_one_support_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.autoconv_lower_bound_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.autoconv_eLpNorm_ge_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.uniformDensity_admissible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.uniform_autoconv_eq_tent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.uniform_autoconv_peak_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.young_l1_linf_discrete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.young_l1_linf_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P11.unnormalized_invalidates_F02": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.BesselEnergia.centered_pairing_sq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.BranchAndBound.checkTree_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.BranchAndBound.lower_bound_of_certTree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.BranchAndBound.eLpNorm_lower_bound_of_certTree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CertificadosInferiores.autoconv_lower_bound_11_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CertificadosInferiores.autoconv_lower_bound_57_100": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CertificadosInferiores.autoconv_eLpNorm_ge_57_100": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CertificadosSuperiores.cert_continuo_N32_frontera": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CertificadosSuperiores.cert_continuo_N64_frontera": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CertificadosSuperiores.cert_continuo_N128_frontera": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CertificadosSuperiores.cert_continuo_N256_frontera": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CertificadosSuperiores.cert_continuo_N512_frontera": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CierreEnergia.lower_bound_of_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Frontera.certified_bracket_P12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Frontera.mejora_estricta_sobre_P10_P11_y_MO2009": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Frontera.exists_admissible_below_MO2009": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CotaInferiorFrontera.autoconv_lower_bound_13116928": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CotaInferiorFrontera.autoconv_lower_bound_S_13116928": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.CotaInferiorFrontera.autoconv_eLpNorm_ge_13116928": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ErrorSoporte.integral_abs_le_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ErrorSoporte.autoconv_supported_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ErrorSoporte.discretization_error_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.IntegralesHiperbolicas.integral_tent_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.IntegralesHiperbolicas.integral_tent_mul_tent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.IntegralesHiperbolicas.integral_cosh_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.IntegralesHiperbolicas.integral_cosh_16_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.IntegralesHiperbolicas.integral_tent_mul_cosh_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.IntegralesHiperbolicas.coshPartialQ_le_cosh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.IntegralesHiperbolicas.sinhPartialQ_le_sinh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.IntegralesHiperbolicas.cosh_le_coshUpperQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.IntegralesHiperbolicas.sinh_le_sinhUpperQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Kronecker.digit_mod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Kronecker.digit_div": [
+      "propext"
+    ],
+    "P12.Kronecker.digit_zero": [
+      "propext"
+    ],
+    "P12.Kronecker.chk_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Kronecker.dsum_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Kronecker.sum_digit_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Kronecker.digit_of_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Kronecker.sq_pack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Kronecker.conv_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Kronecker.kron_cert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Kronecker.conv_eq_intAutoconv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Kronecker.exists_admissible_of_packed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.evalPoly_append": [
+      "propext"
+    ],
+    "P12.KroneckerConvolucion.evalPoly_lt_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.packFast_eq_evalPoly": [
+      "propext"
+    ],
+    "P12.KroneckerConvolucion.unpackTree_evalPoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.evalPoly_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.evalPoly_mul_eq_listConv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.kronecker_conv_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.kronecker_conv_slice_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.getD_le_maxList": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.convCoeff_le_mul_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.strictlyDescLe_all_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.buildKn_eq_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.KroneckerConvolucion.cosh_le_coshPolyNum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.MargenesFrontera.lower_improves_reference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.MargenesFrontera.upper_improves_reference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.MargenesFrontera.lower_from_enclosures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.tent_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.tent_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.tent_eq_zero_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.tent_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.tentMix_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.tentMix_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.tentMix_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.tentMix_support_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.integral_box_mul_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.integrable_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.integrable_symBox": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.integral_symBox_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.gram_nonneg_single_tent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.pairing_autocorr_cosh_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.gram_nonneg_tentMix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.pairing_symKernel_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.pairing_autoconv_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.tent_interp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.cosh_le_secant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.potential_interp_grid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.NucleoTiendas.potential_dom_on_quarter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParsevalAutoconv.autocorrCont_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParsevalAutoconv.integrable_autocorrCont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParsevalAutoconv.integral_autocorrCont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParsevalAutoconv.autocorrCont_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParsevalAutoconv.autocorrCont_support_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParsevalAutoconv.autoconvCont_support_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParsevalAutoconv.lintegral_sq_autoconv_eq_autocorr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParsevalAutoconv.integral_sq_autocorr_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParsevalAutoconv.autocorr_pairing_variance_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParsevalAutoconv.lower_bound_admissible_of_centered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.piece_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.piece_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.piece_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.sum_piece_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.binMass_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.sum_binMass_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.nbin_interval_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.reflectFn_admissible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.convCont_reflectFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.convCont_reflectFn_le_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.ParticionNBin.binMass_reflectFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Reproduccion.density_admissible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Reproduccion.published_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Reproduccion.published_below_pi_quarter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Reproduccion.inherited32_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Reproduccion.certified_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.SchurEnergia.energy_lower_of_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.Truncacion.lower_bound_of_memLp_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.VerificadorInferior.lower_bound_of_cert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.VerificadorInferior.eLpNorm_lower_bound_of_cert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.VerificadorRapido.getZero_polyMul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.VerificadorRapido.getZero_polyMul_eq_intAutoconv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.VerificadorRapido.sum_vecOfList_eq_list_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "P12.VerificadorRapido.checkUpperCert_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "pending": {
+    "cli_code": 2,
+    "result": {
+      "compila": true,
+      "aprobable": false,
+      "estado": "admision_pendiente",
+      "codigo": 0,
+      "duracion_seg": 4.854,
+      "usa_sorry": true,
+      "axiomas": {},
+      "stdout": "D:\\Proyectos\\GonaIoT\\RADIoT\\Matematica\\leanBasico\\c_prototipado\\mathlibLab\\Experimentos\\P12\\Pendientes.lean:27:8: warning: declaration uses `sorry`\nD:\\Proyectos\\GonaIoT\\RADIoT\\Matematica\\leanBasico\\c_prototipado\\mathlibLab\\Experimentos\\P12\\Pendientes.lean:34:8: warning: declaration uses `sorry`\nD:\\Proyectos\\GonaIoT\\RADIoT\\Matematica\\leanBasico\\c_prototipado\\mathlibLab\\Experimentos\\P12\\Pendientes.lean:40:8: warning: declaration uses `sorry`\n",
+      "stderr": ""
+    }
+  },
+  "false_proof": {
+    "code": 1,
+    "seconds": 2.911,
+    "stdout": "<stdin>:1:33: error: Type mismatch\n  True.intro\nhas type\n  True\nbut is expected to have type\n  False\n",
+    "stderr": ""
+  },
+  "figures": [
+    "e01_reproduccion.png",
+    "e04_busqueda.png",
+    "e05_malla.png",
+    "p12_arbol_bnb_cotas_inferiores.png",
+    "p12_perfil_optimo_N4096.png",
+    "p12_progresion_corchete.png"
+  ]
+}

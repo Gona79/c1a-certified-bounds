@@ -1,0 +1,3 @@
+* -text whitespace=cr-at-eol
+# Conservar también el salto final del módulo original auditado.
+MathlibLab/P12/NucleoTiendas.lean whitespace=cr-at-eol,-blank-at-eof

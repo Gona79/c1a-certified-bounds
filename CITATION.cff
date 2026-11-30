@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite el commit exacto utilizado para reproducir los resultados."
+title: "Cotas certificadas para la constante de autoconvolución C1a"
+type: software
+authors:
+  - name: "Gona79"
+repository-code: "https://github.com/Gona79/c1a-certified-bounds"
+license: MIT
+abstract: "Demostraciones en Lean 4 y certificados exactos de cotas de autoconvolución."

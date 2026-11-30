@@ -1,0 +1,11 @@
+{
+  "anchura_fuera_de_soporte": "Anchos del nucleo fuera de (0, P]",
+  "masa_incorrecta": "Masas del nucleo invalidas",
+  "testigo_nulo": "m1 no positivo: 0.0",
+  "umbral_invalido": "Umbral declarado demasiado alto",
+  "superior_altura_negativa": "Se requieren alturas naturales y un perfil no vac\u00edo",
+  "superior_vacio": "Se requieren alturas naturales y un perfil no vac\u00edo",
+  "superior_masa": "Masa o altura declarada incorrecta",
+  "superior_pico": "No se reprodujo el certificado superior",
+  "superior_alterado": "Masa o altura declarada incorrecta"
+}

@@ -1,0 +1,4 @@
+{
+  "C1aBounds.lower_bound": "propext, Classical.choice, Quot.sound",
+  "C1aBounds.upper_bound": "propext, Classical.choice, Quot.sound"
+}

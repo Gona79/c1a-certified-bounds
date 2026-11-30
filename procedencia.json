@@ -1,0 +1,155 @@
+{
+  "laboratorio_commit": "5a2d34d9097ac9cd7c4382c65a718300d07e11d9",
+  "archivos": [
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/Kronecker.lean",
+      "destination": "MathlibLab/P12/Kronecker.lean",
+      "sha256": "fb7d6c012f2ef6316b3ac6d424f721816ab43ad141600393cc72e2eb57027857"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/VerificadorRapido.lean",
+      "destination": "MathlibLab/P12/VerificadorRapido.lean",
+      "sha256": "9aca0db97f19aca9730976f5f79b8268957171e3c40f47fd4d1d30784b539a58"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P11/DesigualdadesBasicas.lean",
+      "destination": "MathlibLab/P11/DesigualdadesBasicas.lean",
+      "sha256": "082ff54e001bd5044d86ea8890d46a9402d3a464ce89d6ef7eb14f496ea8751c"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P10/PuenteEscalonado.lean",
+      "destination": "MathlibLab/P10/PuenteEscalonado.lean",
+      "sha256": "2a0875ab2331fb54296bac2ae6f5534839c2c6d8950b26ddeeec53d71d0a61ff"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P09/InterfazP10.lean",
+      "destination": "MathlibLab/P09/InterfazP10.lean",
+      "sha256": "6fa38c48e8aac3ba15bdb5d5dac3641b30eddcb77fa9e417eff80b0123dbbd5a"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P09/Autoconvolucion.lean",
+      "destination": "MathlibLab/P09/Autoconvolucion.lean",
+      "sha256": "ff59a9894955964d375d05b0a4526f3658dc434e02fa7299644b3e0f4d909742"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P05/ProbabilidadDiscreta.lean",
+      "destination": "MathlibLab/P05/ProbabilidadDiscreta.lean",
+      "sha256": "80b6b37cdc59698ed6589dfed5312bacec1206b7bb4366eb25f4555560ffd288"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P04/ConvolucionDiscreta.lean",
+      "destination": "MathlibLab/P04/ConvolucionDiscreta.lean",
+      "sha256": "c75392172c1802a10f24758e2ec2cb3b2b834925b7ddca07c8d91272f741c06e"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P09/EscalamientoContinuo.lean",
+      "destination": "MathlibLab/P09/EscalamientoContinuo.lean",
+      "sha256": "1bcf2c57bce7929f6e17562e6339c54eb57e06723b9a869a8ba3b80bf2b286ee"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P11/CotaNoTrivial.lean",
+      "destination": "MathlibLab/P11/CotaNoTrivial.lean",
+      "sha256": "8b5c94b97a40806989181d9c894b51f2e232602e5bae5d4e61a65166ca1b310a"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P10/OptimosYCertificados.lean",
+      "destination": "MathlibLab/P10/OptimosYCertificados.lean",
+      "sha256": "998d6c65b6b71852d64bf2bc9cbd2d9f748ebe51529dad5af86c882a3c8c1114"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/CotaInferiorFrontera.lean",
+      "destination": "MathlibLab/P12/CotaInferiorFrontera.lean",
+      "sha256": "238c9050e8fedae53a235ce7df0363957561fc2cd12bd0b8ac3295497dfc35f8"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/VerificadorInferior.lean",
+      "destination": "MathlibLab/P12/VerificadorInferior.lean",
+      "sha256": "6c1545226326421ad3b5fb4ffba6718b9b75cd80e8cd4647eb6bb57bba414c8b"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/SchurEnergia.lean",
+      "destination": "MathlibLab/P12/SchurEnergia.lean",
+      "sha256": "90dc3d8b0b65b0f0ed2d174653ef841a7c9f387780bef42488c94d27974b2766"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/ParsevalAutoconv.lean",
+      "destination": "MathlibLab/P12/ParsevalAutoconv.lean",
+      "sha256": "668d069e87df2a261ecae8670f454da9dd884a4022eddbdc57a83d1e107665fe"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/Truncacion.lean",
+      "destination": "MathlibLab/P12/Truncacion.lean",
+      "sha256": "c03fa2ad8f7ef717faeab34ddf4c42ae5e15d743790e7a2eee4f3c43d2a30f00"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/BesselEnergia.lean",
+      "destination": "MathlibLab/P12/BesselEnergia.lean",
+      "sha256": "5d42989e045e08c6bcb73b4c8e45025c891e7f4987421334b7fbabf4919e97ab"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/NucleoTiendas.lean",
+      "destination": "MathlibLab/P12/NucleoTiendas.lean",
+      "sha256": "f104ad56973006f43403569294bc733feddf22b7b8b3879d61ff91961eaf59a1"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/KroneckerConvolucion.lean",
+      "destination": "MathlibLab/P12/KroneckerConvolucion.lean",
+      "sha256": "c8fd42800bcf46b498fd8c49ce83900d461c738fb94b5ca6a42739c09f4a48b4"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/IntegralesHiperbolicas.lean",
+      "destination": "MathlibLab/P12/IntegralesHiperbolicas.lean",
+      "sha256": "b0a8ecc34c2231e36475e8d5e3e5d9186a954d2eba270ba97895e65c35876c19"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/MathlibLab/P12/CierreEnergia.lean",
+      "destination": "MathlibLab/P12/CierreEnergia.lean",
+      "sha256": "1fd8811787186d398683d7f31eb59f1964bf0785a78961c321ff0f7a36da113d"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/lean-toolchain",
+      "destination": "lean-toolchain",
+      "sha256": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/lake-manifest.json",
+      "destination": "lake-manifest.json",
+      "sha256": "bb8670c07da0edd3722aa321e0497959d6d4c2230afc368f985beacdd8eaa311"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/lakefile.toml",
+      "destination": "lakefile.toml",
+      "sha256": "b654aa8009ff9bf6ec8947d7db328e93708748fb734e02b124b4d363f207bb6b"
+    },
+    {
+      "source": "LICENSE",
+      "destination": "LICENSE",
+      "sha256": "060c6fc59965fa70859fb4de21355dcd6b9ba4e2e0000d89cf37dc791002874a"
+    },
+    {
+      "source": "c_prototipado/experimentos/P12/datos/frontera_inferior_13116928.json",
+      "destination": "certificados/inferior.json",
+      "sha256": "0c98139cebda01d9ece0cd254e0adf8c70685da0db0118029d04753fc748a69a"
+    },
+    {
+      "source": "c_prototipado/experimentos/P12/datos/frontera_superior_delta.json.gz",
+      "destination": "certificados/superior_delta.json.gz",
+      "sha256": "23d2f786521e73fc955ca5a6a6c6a8ad7d81ec55e76a8adb568700a4aea251f8"
+    },
+    {
+      "source": "c_prototipado/experimentos/P12/generar_p4096_suave.py",
+      "destination": "verificacion/original/generar_p4096_suave.py",
+      "sha256": "2a7c051379aa3fe7b5fb0ff9056962c14c81c1511ae236f4862928abcdd5a5e8"
+    },
+    {
+      "source": "c_prototipado/registros/P12/validacion_frontera_lean.md",
+      "destination": "docs/validacion_laboratorio.md",
+      "sha256": "fcf1780713e8bf500d83de263174fe622aaa7adda39f4ee41c09fad27427eba8"
+    },
+    {
+      "source": "c_prototipado/mathlibLab/Experimentos/P12/SuperiorEmpaquetada.lean",
+      "destination": "C1aBounds/Superior.lean",
+      "sha256": "2e3c8f67e21914e79ceb2324be69b9aee296f8d1d19c5d375f18f2fd1bd93f4b"
+    }
+  ]
+}

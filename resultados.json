@@ -1,0 +1,20 @@
+{
+  "inferior": {
+    "S": "102476/78125",
+    "C": "51238/78125",
+    "certificado": "certificados/inferior.json",
+    "teorema": "C1aBounds.lower_bound",
+    "descubrimiento_commit": "48a070e307833c6dce02abef2de1228cd5bed090",
+    "fecha_autor": "2026-11-30T18:38:10-03:00"
+  },
+  "superior": {
+    "S": "6110077422976451092894456531124224/4066161782433173400478183764081361",
+    "C": "6110077422976451092894456531124224/8132323564866346800956367528162722",
+    "certificado": "certificados/superior.bin",
+    "teorema": "C1aBounds.upper_bound",
+    "descubrimiento_commit": "29b6bfa24cbeae7de8a52f0547b582b6bb20b647",
+    "fecha_autor": "2026-11-30T00:52:46-03:00"
+  },
+  "clase_formal": "P11.IsAdmissible",
+  "definicion_oficial_y_comparator": "pendiente"
+}

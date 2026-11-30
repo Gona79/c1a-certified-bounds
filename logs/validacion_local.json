@@ -1,0 +1,12 @@
+{
+  "fecha_local": "2026-11-30",
+  "lake_build": "correcto",
+  "solution_warningAsError": "correcto",
+  "axiomas": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "cache": "compartida con el laboratorio; descarga limpia pendiente",
+  "publicacion": "no realizada"
+}
