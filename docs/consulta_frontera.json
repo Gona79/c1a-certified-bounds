@@ -1,0 +1,223 @@
+{
+  "fecha_consulta": "2026-11-30",
+  "catalogo": {
+    "commit": "9044ccaf94ae1f0db5b549027462239bba32e0bf",
+    "url": "https://github.com/teorth/optimizationproblems/blob/9044ccaf94ae1f0db5b549027462239bba32e0bf/constants/1a.md"
+  },
+  "inferior_antecedente": {
+    "valor": "13115/10000",
+    "commit": "e1117a1d1578b947039236ffd2ceea211c7e3a7a",
+    "url": "https://github.com/akhtyamovpavel/c1a-lower-bound-lean4/blob/e1117a1d1578b947039236ffd2ceea211c7e3a7a/README.md",
+    "estado": "Anuncio del autor; no reproducido localmente para esta consulta"
+  },
+  "superior_antecedente": {
+    "valor": "24440309691768679463247675392/16264647129627086646956500225",
+    "clave": "Kir2026",
+    "estado": "Fila del catalogo; PR 479 solicita actualizar su verificacion"
+  },
+  "pull_requests_abiertos": [
+    {
+      "numero": 492,
+      "titulo": "89c: drop the asterisk on 0.000033123924116 (independent replay on #308)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/492",
+      "sha": "cdc48f5262c649fdfc20404722782bedf6e69267",
+      "archivos": [
+        "README.md",
+        "constants/89c.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 491,
+      "titulo": "70a: drop the asterisk on 1.20194336 (two independent replays)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/491",
+      "sha": "761421e2d5f5c650451b7017b715f53c4e8e3986",
+      "archivos": [
+        "README.md",
+        "constants/70a.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 490,
+      "titulo": "1b: lower bound C_1b >= 0.3806350250521232* ([Sam2026e])",
+      "url": "https://github.com/teorth/optimizationproblems/pull/490",
+      "sha": "7ed9e2579bbfbfb5354f14132c7b6724b45b3c84",
+      "archivos": [
+        "README.md",
+        "constants/1b.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 489,
+      "titulo": "Link Lean 4 kernel checks for 1d [STEPS2026], 1d [AER2026], 1c [R2026] and 49a [Cla2026] (#309)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/489",
+      "sha": "ced076b8a3b1a5f2f44a9a589e5a6392b5735f44",
+      "archivos": [
+        "constants/1c.md",
+        "constants/1d.md",
+        "constants/49a.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 488,
+      "titulo": "17a: add [Son2026] upper bound 3.7707557191272627* (smooth bootstrap from GNNW v2)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/488",
+      "sha": "175ae0d5db9c4afbad96e6727dbc6c0b9ade390c",
+      "archivos": [
+        "README.md",
+        "constants/17a.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 487,
+      "titulo": "C_81 (Brun's constant): improved unconditional upper bound B < 2.28105*",
+      "url": "https://github.com/teorth/optimizationproblems/pull/487",
+      "sha": "c9e2f96723d8937c169364141cfae65802d47168",
+      "archivos": [
+        "README.md",
+        "constants/81a.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 486,
+      "titulo": "1d: certified upper bound C_1d <= 1.451300424491136 (N = 1,638,400)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/486",
+      "sha": "5f5ad0e21df3111ae26c869ea7d256909786f992",
+      "archivos": [
+        "README.md",
+        "constants/1d.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 485,
+      "titulo": "C21: backfill two dated Recent progress entries",
+      "url": "https://github.com/teorth/optimizationproblems/pull/485",
+      "sha": "f393bc34e0934614fbe59b279f6142b0a7fcfbcd",
+      "archivos": [
+        "README.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 484,
+      "titulo": "C21: sync the front-table cell with the recorded 0.107964910079* bound",
+      "url": "https://github.com/teorth/optimizationproblems/pull/484",
+      "sha": "db3208d2ba5438af5c639fbbe3e098158b21f253",
+      "archivos": [
+        "README.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 483,
+      "titulo": "Add C_4c: Behrend constant for three-term progression-free sets (upper bound 2√log₂(250/73) ≈ 2.665303)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/483",
+      "sha": "b73e5b6272ba09911a00c19c57500744cc0a2378",
+      "archivos": [
+        "constants/4c.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 481,
+      "titulo": "9a: record the 700-coordinate C7 lower bound > 3.258840600867091819",
+      "url": "https://github.com/teorth/optimizationproblems/pull/481",
+      "sha": "215e0575a21a144c93f6f659a8612037e2ac75e6",
+      "archivos": [
+        "README.md",
+        "constants/9a.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 480,
+      "titulo": "45a: consolidate #281, #290 and #382 (per #453)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/480",
+      "sha": "170efefa451e8e23a01ba8892592dd540f784404",
+      "archivos": [
+        "README.md",
+        "constants/45a.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 479,
+      "titulo": "1a: link Palomar entry PALOMAR-2026-11-30-000003 v1 for [Kir2026] and clear upper asterisk",
+      "url": "https://github.com/teorth/optimizationproblems/pull/479",
+      "sha": "750c3e0817fcc659cf4d298d211e1b9e97d9dd83",
+      "archivos": [
+        "README.md",
+        "constants/1a.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 478,
+      "titulo": "1b: upper bound C_1b <= 0.3808556354252174* (N = 75,264 exact zero-float step witness, D = 10^22)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/478",
+      "sha": "22bbbc6dcb4851eb9597f8b9696bf7c0f8b3a5fb",
+      "archivos": [
+        "README.md",
+        "constants/1b.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 382,
+      "titulo": "45a: upper bound 0.490179107442766 (113-prime obstruction certificate)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/382",
+      "sha": "47e94d6cfed64fa238e906a7e64a7d6a916b96de",
+      "archivos": [
+        "README.md",
+        "constants/45a.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 381,
+      "titulo": "Update Constant 21a: two claimed proofs of GRH",
+      "url": "https://github.com/teorth/optimizationproblems/pull/381",
+      "sha": "d54df9477825f0629ad300750aaa64bab10b827b",
+      "archivos": [
+        "README.md",
+        "constants/21a.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 290,
+      "titulo": "C45: improved upper bound 0.489481743486002 (29-prime base, 54 primes)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/290",
+      "sha": "67f0abd6021a99abc1448ae4205ec0c1e63e244f",
+      "archivos": [
+        "README.md",
+        "constants/45a.md"
+      ],
+      "pagina_completa": true
+    },
+    {
+      "numero": 281,
+      "titulo": "C45: improved upper bound 0.489440909905826 (59 primes)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/281",
+      "sha": "005f33ac4ce15ba83e0fdb6b3f9305eaa699b6bd",
+      "archivos": [
+        "README.md",
+        "constants/45a.md"
+      ],
+      "pagina_completa": true
+    }
+  ],
+  "alcance": "Consulta fechada de las fuentes indicadas y todos los PR abiertos devueltos en una pagina completa; no garantiza ausencia de anuncios externos.",
+  "comparaciones_exactas": {
+    "mejora_inferior": "241/1250000",
+    "mejora_superior": "87694609515670257986030293422813602220285846618112/66134686563251072140575343872226331968873402818540374714806225",
+    "mejora_superior_decimal": "1.32600022881788850476596142296923046942833429989870191324342E-12",
+    "comparacion": "Productos cruzados de enteros mediante Fraction; ambas mejoras estrictas."
+  }
+}

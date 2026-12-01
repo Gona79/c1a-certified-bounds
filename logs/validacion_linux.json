@@ -1,0 +1,21 @@
+{
+  "run_id": 46665242995,
+  "source_commit": "73cc1675cc842ad1a557bfc181d09df14dbd140d",
+  "url": "https://github.com/Gona79/c1a-certified-bounds/actions/runs/46665242995",
+  "job_id": 142705289913,
+  "github_job_conclusion": "success",
+  "github_workflow_conclusion": "success",
+  "mandatory_exit_code": 0,
+  "accepted_kernels": [
+    "Lean default",
+    "NanoDa"
+  ],
+  "nanoda_accepted_at_utc": "2026-12-01T14:29:07Z",
+  "lean_accepted_at_utc": "2026-12-01T14:34:08Z",
+  "conron": {
+    "status": "sin dictamen",
+    "scope": "Diagnostico adicional manual, excluido de esta ejecucion."
+  },
+  "previous_evidence": "validacion_linux_anterior.json",
+  "scope": "Ambos teoremas oficiales aceptados por Comparator, Lean y NanoDa; no equivale a registro Palomar ni a revision humana."
+}

@@ -1,0 +1,11 @@
+{
+  "codigo": 1,
+  "limite": "limite_tiempo_diagnostico",
+  "segundos": 240.1,
+  "maximo_rss": 3477938176,
+  "hilos": 1,
+  "stdout": "",
+  "stderr": "",
+  "estado": "diagnostico_detenido_sin_dictamen",
+  "alcance": "La parada a 240 segundos fue impuesta por el diagnostico; no es rechazo ni aceptacion de la prueba."
+}

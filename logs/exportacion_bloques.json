@@ -1,0 +1,10 @@
+{
+  "estado": "exportacion_completada",
+  "codigo_salida": 0,
+  "duracion_maxima_muestreada_segundos": 100,
+  "intervalo_muestreo_segundos": 5,
+  "bytes": 307359853,
+  "sha256": "2ca0fb9f72af834280742996cd3867b9481b843733b4a335815045ac91b40ec1",
+  "bloque_maximo_bytes": 4096,
+  "alcance": "Exportacion local completa; no equivale a dictamen de Comparator o NanoDa"
+}

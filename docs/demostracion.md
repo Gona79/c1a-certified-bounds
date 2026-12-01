@@ -18,8 +18,10 @@ La convolución es lineal entre nudos. El empaquetado de Kronecker con base
 mediante un cuadrado entero, sin acarreo. La prueba conecta esos coeficientes
 con la integral continua usada por `P11.IsAdmissible`.
 
-`Solution.lean` expresa estos resultados sobre la clase admisible del laboratorio.
-La exportación incluye los enunciados que Lean realmente demuestra. La adaptación
-a `Constant1a.C1a` de formal-conjectures y su cotejo con Comparator queda pendiente
-para la presentación a Palomar. La igualdad informal de normalizaciones requiere
-el enlace formal con aquella definición de supremo sobre todas las funciones L².
+`Solution.lean` demuestra ahora las dos cotas directamente sobre `Constant1a.C1a`.
+Los enunciados locales se conservan como `normalized_lower_bound` y
+`normalized_upper_bound`. El cambio de escala, los cuantificadores L² y las
+condiciones de los supremos se prueban en los módulos del
+[puente oficial](puente_oficial.md). Comparator aceptó ambas cotas con Lean y NanoDa en Linux; la
+[evidencia](validacion_linux.md) distingue esa aceptación de la revisión humana
+y del registro externo, todavía pendientes.

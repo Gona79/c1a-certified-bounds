@@ -8,5 +8,12 @@
     "Quot.sound"
   ],
   "cache": "compartida con el laboratorio; descarga limpia pendiente",
-  "publicacion": "no realizada"
+  "publicacion": "no realizada",
+  "enunciados": "Constant1a.C1a",
+  "puente": "demostrado",
+  "build_log": "logs/build_puente.log",
+  "strict_log": "logs/solution_puente.log",
+  "definicion_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "comparator": "pendiente en Linux",
+  "publicacion_puente": "no realizada"
 }
