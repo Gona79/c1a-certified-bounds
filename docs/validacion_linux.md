@@ -92,3 +92,12 @@ Fuentes operativas:
 - https://github.com/PalomarRegistry/PalomarTemplate
 - https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md
 - https://github.com/mathlib-initiative/formalization.yaml
+
+## Ejecución completa aprobada
+
+La ejecución 46665242995 del commit 73cc167 terminó completamente en verde.
+NanoDa aceptó a las 14:29:07 UTC y Lean a las 14:34:08 UTC del 1 de diciembre
+de 2026. Metadatos y certificados exactos también pasaron. La evidencia está
+en logs/validacion_linux.json y logs/comparator_linux_verde.log. El registro
+anterior se conserva en logs/validacion_linux_anterior.json. No se ejecutó
+con-ron en este workflow ni se le atribuye aceptación.

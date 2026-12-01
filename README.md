@@ -3,6 +3,7 @@
 [![Lean](https://img.shields.io/badge/Lean-4.37.0--rc1-blue)](lean-toolchain)
 [![Mathlib](https://img.shields.io/badge/Mathlib-31ce06ea-blue)](lake-manifest.json)
 [![Licencias](https://img.shields.io/badge/licencias-MIT_y_Apache--2.0-green)](THIRD_PARTY_NOTICES.md)
+[![CI](https://github.com/Gona79/c1a-certified-bounds/actions/workflows/certificacion.yml/badge.svg?branch=main)](https://github.com/Gona79/c1a-certified-bounds/actions/workflows/certificacion.yml)
 [![Estado](https://img.shields.io/badge/estado-Lean_y_NanoDa_verificados-blue)](docs/revision.md)
 
 Demostraciones en Lean 4, certificados exactos y procedimientos reproducibles
