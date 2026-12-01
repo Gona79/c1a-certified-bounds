@@ -1,0 +1,9 @@
+{
+  "repository": "google-deepmind/formal-conjectures",
+  "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "path": "FormalConjectures/OptimizationConstants/1a.lean",
+  "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OptimizationConstants/1a.lean",
+  "sha256_source": "2349525c63ab3d3a63dcc27b2a0997190ea4761d57146a1b9b137cf4be895d0e",
+  "license": "Apache-2.0",
+  "expression": "sSup {C : \u211d | \u2200 \u2983f : \u211d \u2192 \u211d\u2984, 0 \u2264 f \u2192 MemLp f 2 \u2192\n    C * (\u222b x in (- 1 / 4)..(1 / 4), f x) ^ 2\n      \u2264 sSup {\u222b x, f (t - x) * f x | t \u2208 Icc (- 1 / 2 : \u211d) (1 / 2)}}\n"
+}

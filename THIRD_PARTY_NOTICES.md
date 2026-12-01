@@ -26,3 +26,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Definición oficial de C1a
+
+`C1aBounds/Defs.lean` y la definición reproducida en `Challenge.lean` conservan
+el cuerpo de `Constant1a.C1a` de The Formal Conjectures Authors, copyright 2025,
+revisión `9097e2f90e66d2f6244209cb1c07f7120d17ec53` de
+https://github.com/google-deepmind/formal-conjectures.
+Esas partes se distribuyen bajo Apache-2.0, cuyo texto se incluye en
+`LICENSES/Apache-2.0.txt`. La licencia MIT general no sustituye esta licencia.
+Se adaptaron los imports y se omitieron atributos específicos del registro.
+Los puentes analíticos nuevos se desarrollaron aquí, sin copiar pruebas externas.

@@ -2,8 +2,8 @@
 
 [![Lean](https://img.shields.io/badge/Lean-4.37.0--rc1-blue)](lean-toolchain)
 [![Mathlib](https://img.shields.io/badge/Mathlib-31ce06ea-blue)](lake-manifest.json)
-[![Licencia](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
-[![Estado](https://img.shields.io/badge/estado-preparación_local-orange)](docs/revision.md)
+[![Licencias](https://img.shields.io/badge/licencias-MIT_y_Apache--2.0-green)](THIRD_PARTY_NOTICES.md)
+[![Estado](https://img.shields.io/badge/estado-puente_formal_verificado-blue)](docs/revision.md)
 
 Demostraciones en Lean 4, certificados exactos y procedimientos reproducibles
 para dos cotas de autoconvolución de densidades no negativas de masa uno.
@@ -14,15 +14,19 @@ En soporte [0,1] se usa la constante C. La escala usual de C1a es S=2C.
 | Inferior | 102476/78125 | 1.3116928 |
 | Superior | 6110077422976451092894456531124224/4066161782433173400478183764081361 | 1.502664613438034, hacia arriba |
 
-Las pruebas se exportan desde la clase `P11.IsAdmissible` del laboratorio.
+Las pruebas parten de la clase `P11.IsAdmissible` del laboratorio y se conectan
+formalmente con la definición oficial de C1a.
 Los enunciados públicos `C1aBounds.lower_bound` y `C1aBounds.upper_bound`
-están en [Solution.lean](Solution.lean). El estado de la adaptación a la definición
-oficial y la revisión externa se detalla en [docs/revision.md](docs/revision.md).
+están en [Solution.lean](Solution.lean) y demuestran las cotas directamente
+sobre `Constant1a.C1a`. El [puente formal](docs/puente_oficial.md) documenta la
+definición fijada y sus hipótesis. Comparator y la revisión externa siguen
+pendientes; véase [docs/revision.md](docs/revision.md).
 
 ## Reproducir los resultados
 
 ```powershell
 python -m pip install -r requirements.txt
+python verificacion/verificar_definicion_oficial.py
 python verificacion/comprobar.py
 python verificacion/auditar_inferior_independiente.py certificados/inferior.json
 python verificacion/ntt_independiente.py
@@ -41,6 +45,7 @@ Las salidas reales de la nueva exportación se conservan en logs.
 ## Documentación
 
 - [Demostración y alcance](docs/demostracion.md).
+- [Puente con la definición oficial](docs/puente_oficial.md).
 - [Reproducción y recursos](docs/reproduccion.md).
 - [Procedencia, créditos y asistencia de IA](PROVENANCE.md).
 - [Revisión y tareas de publicación](docs/revision.md).
@@ -48,4 +53,5 @@ Las salidas reales de la nueva exportación se conservan en logs.
 
 La construcción inferior y sus parámetros proceden del laboratorio de Gona79.
 El perfil superior refina el certificado público de Will Kirschenman y conserva
-los créditos del trabajo previo. La revisión externa sigue pendiente.
+los créditos del trabajo previo. La definición oficial reproducida conserva su licencia Apache-2.0.
+La revisión externa sigue pendiente.

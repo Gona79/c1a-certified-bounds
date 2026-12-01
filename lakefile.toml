@@ -23,3 +23,6 @@ name = "C1aBounds"
 
 [[lean_lib]]
 name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"

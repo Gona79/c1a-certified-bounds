@@ -7,6 +7,7 @@ module
 
 public import Lean.Elab.Term.TermElabM
 public import MathlibLab.P12.Kronecker
+public import C1aBounds.TestigoCuadrado
 
 /-!
 # Comprobación de la instancia superior de frontera
@@ -70,6 +71,17 @@ theorem certified_upper_bound :
       ∀ t : ℝ, P09.Continuo.convCont f f t ≤
         (6110077422976451092894456531124224 : ℝ) / 8132323564866346800956367528162722 := by
   exact Kronecker.exists_admissible_of_packed
+    (by decide) packedLt digitLe (by decide) peakLe (by decide) massLe
+    (by decide) (by decide)
+
+set_option maxHeartbeats 0 in
+-- Reutiliza las cuatro comprobaciones del certificado ya presentes.
+/-- Testigo superior con pertenencia explicita a L2. -/
+theorem certified_upper_bound_memLp :
+    ∃ f : ℝ → ℝ, P11.IsAdmissible f ∧ MeasureTheory.MemLp f 2 ∧
+      ∀ t : ℝ, P09.Continuo.convCont f f t ≤
+        (6110077422976451092894456531124224 : ℝ) / 8132323564866346800956367528162722 := by
+  exact Kronecker.exists_admissible_memLp_of_packed
     (by decide) packedLt digitLe (by decide) peakLe (by decide) massLe
     (by decide) (by decide)
 

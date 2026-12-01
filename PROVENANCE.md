@@ -24,7 +24,12 @@ elaboración y sus recursos; se conservan las comprobaciones `decide +kernel`.
 El entero empaquetado se declaró `noncomputable` para evitar convertirlo
 en código C durante `lake build`; sus desigualdades siguen probándose en el kernel.
 El resto de las pruebas se conserva byte por byte. `Solution.lean` aporta
-dos nombres de entrada a los teoremas ya demostrados.
+los enunciados sobre `Constant1a.C1a`; los enunciados locales previos se conservan
+con los prefijos `normalized_`. El puente nuevo está descrito en docs/puente_oficial.md.
+Superior agrega un teorema L² que reutiliza sus cuatro comprobaciones reflexivas.
+Los 21 módulos originales MathlibLab y los certificados permanecen byte por byte.
+La definición oficial se reproduce bajo Apache-2.0 desde la revisión fijada en
+docs/fuente_oficial.json; no se copiaron demostraciones externas para este puente.
 
 Responsable y cuenta de publicación declarada por el proyecto original, Gona79.
 La investigación y formalización contaron con asistencia de IA mediante Codex
