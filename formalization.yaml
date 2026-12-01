@@ -1,0 +1,139 @@
+version: v0.4
+project:
+  name: Cotas certificadas para la constante de autoconvolución C1a
+  description: 'Dos cotas racionales para Constant1a.C1a: 102476/78125 como cota inferior y 6110077422976451092894456531124224/4066161782433173400478183764081361
+    como superior. Incluye pruebas Lean de extremo a extremo, certificados exactos y puentes de normalización.'
+  authors:
+  - Gona79
+  license: MIT
+  responsible_maintainers:
+  - Gona79
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+  - math.CA
+  msc2020:
+  - 42A85
+sources:
+- title: Certificados racionales de las dos cotas C1a presentadas en este repositorio
+  type: original-proof
+  relationship: other
+  authors:
+  - Gona79
+  note: Los valores se presentan con sus certificados; la condición de récord vigente requiere revisar
+    anuncios concurrentes. El testigo superior refina la construcción previa de Will Kirschenman,
+    expresamente acreditada.
+- title: Tao’s Optimization constant 1a, definición formal
+  authors:
+  - The Formal Conjectures Authors
+  type: formalization
+  relationship: background
+  id: https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/OptimizationConstants/1a.lean
+  license: Apache-2.0
+  note: Se conserva el cuerpo de Constant1a.C1a, sustituyendo imports y omitiendo atributos de registro.
+- title: Certificado superior de autoconvolución de Will Kirschenman
+  authors:
+  - Will Kirschenman
+  type: formalization
+  relationship: background
+  id: https://github.com/willk30/optimization-certificates/tree/c1ead4cfdde623a57d3a60f8b8abe56337095927/c1a-upper
+  license: MIT
+  note: El testigo superior refina las alturas publicadas y el verificador Kronecker adapta su código
+    MIT. Se conservan los avisos de autoría; esto no implica aval del autor.
+  author_endorsement: not-contacted
+- title: Marco de cota inferior mediante núcleos triangulares y dos testigos
+  authors:
+  - Pavel Akhtyamov
+  type: formalization
+  relationship: background
+  id: https://github.com/akhtyamovpavel/c1a-lower-bound-lean4
+  note: Antecedente de la arquitectura analítica. El certificado inferior de 59 tiendas es el del
+    laboratorio documentado en PROVENANCE.md.
+  author_endorsement: not-contacted
+- title: Extensión de la cota inferior a 1.3113
+  type: formalization
+  relationship: background
+  id: https://github.com/Aetheioai/c1a-lower-bound-13113
+  note: Antecedente de la ampliación del marco analítico, sin copiar sus coeficientes para el certificado
+    inferior.
+related_formalizations:
+- id: https://github.com/willk30/optimization-certificates/tree/c1ead4cfdde623a57d3a60f8b8abe56337095927/c1a-upper
+  relationship: adapts
+  note: Procedencia del verificador Kronecker y del testigo superior inicial.
+- id: https://github.com/akhtyamovpavel/c1a-lower-bound-lean4
+  relationship: builds-on
+  note: Arquitectura de núcleos triangulares, Bessel y complemento de Schur; alcance y créditos en
+    PROVENANCE.md.
+status:
+  scope: 'Ambos teoremas finales se demuestran para la definición oficial fijada, sin hipótesis adicionales:
+    funciones globalmente no negativas de L² y masa en el intervalo central. El cambio de escala,
+    el caso de masa cero y la finitud de los supremos están formalizados. No determina el valor exacto
+    de C1a ni acredita por sí mismo novedad o aceptación externa.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: C1aBounds.lower_bound
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C1aBounds.upper_bound
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: Codex y Antigravity
+    tool_setup: Lean 4, Mathlib, aritmética racional Python, Kronecker, NTT/CRT y decide +kernel.
+      No se usa native_decide como fundamento de los teoremas.
+    cost:
+      wall_time: No contabilizado integralmente; ejecuciones conservadas en logs.
+      spend_usd: Uso por suscripción, sin coste por resultado registrado.
+      hardware: Equipo Windows local; validación Linux mediante GitHub Actions.
+    prompting_notes: Objetivos y decisiones de publicación definidos por el responsable; formalización
+      y comprobaciones asistidas por IA.
+  spend_usd: No contabilizado.
+  notes: Los modelos exactos de todas las fases no se registraron de forma completa; no se inventa
+    esa información. Gona79 dirige el proyecto. La revisión externa no se presume a partir de verificaciones
+    de otros agentes.
+fidelity:
+  divergences: El cuerpo de Constant1a.C1a coincide con la revisión fijada salvo espacios; se adaptan
+    imports y atributos. Los enunciados finales usan esa definición. El desafío contiene dos admisiones
+    deliberadas; Solution no las importa. No se declara equivalencia con formulaciones fuera de L²
+    sin demostración.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Compilación y auditoría local del kernel de Lean completadas con tres axiomas estándar. Comparator
+    en Linux y revisión humana externa pendientes; no existe todavía identificador Palomar ni DOI
+    de esta versión.
+alignment:
+  namespace: C1aBounds
+  statements:
+  - source: Cota inferior racional del certificado P4096
+    lean: C1aBounds.lower_bound
+    module: Solution
+    status: proved
+    note: 102476/78125 ≤ Constant1a.C1a.
+  - source: Testigo superior entero de 262144 celdas
+    lean: C1aBounds.upper_bound
+    module: Solution
+    status: proved
+    note: Constant1a.C1a ≤ 6110077422976451092894456531124224/4066161782433173400478183764081361.
+acknowledgements: Lean, Mathlib y sus autores; Will Kirschenman por el antecedente superior; trabajos
+  de Akhtyamov y Khalid por la arquitectura inferior. Créditos y licencias completos en PROVENANCE.md
+  y THIRD_PARTY_NOTICES.md.

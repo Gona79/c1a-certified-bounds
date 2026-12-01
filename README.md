@@ -25,7 +25,8 @@ pendientes; véase [docs/revision.md](docs/revision.md).
 ## Reproducir los resultados
 
 ```powershell
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -r requirements-validacion.txt
+python verificacion/validar_metadatos.py
 python verificacion/verificar_definicion_oficial.py
 python verificacion/comprobar.py
 python verificacion/auditar_inferior_independiente.py certificados/inferior.json
@@ -46,6 +47,7 @@ Las salidas reales de la nueva exportación se conservan en logs.
 
 - [Demostración y alcance](docs/demostracion.md).
 - [Puente con la definición oficial](docs/puente_oficial.md).
+- [Validación Linux y metadatos](docs/validacion_linux.md).
 - [Reproducción y recursos](docs/reproduccion.md).
 - [Procedencia, créditos y asistencia de IA](PROVENANCE.md).
 - [Revisión y tareas de publicación](docs/revision.md).

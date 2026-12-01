@@ -30,4 +30,6 @@ config['external_kernels'] = {
 }
 pathlib.Path(sys.argv[1]).write_text(json.dumps(config))
 PY
+# Obtener solo la cache de dependencias fijadas, partiendo del clon limpio.
+lake exe cache get
 lake comparator --config "$config"

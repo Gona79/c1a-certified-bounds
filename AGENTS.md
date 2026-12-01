@@ -6,7 +6,10 @@ Los enunciados finales del paquete están en Solution.lean.
 El puente a Constant1a.C1a está demostrado y auditado para ambas cotas.
 Challenge.lean contiene únicamente las dos admisiones deliberadas del desafío.
 Nunca importar Challenge desde Solution ni desde las pruebas.
-Comparator, formalization.yaml, Palomar y el clon limpio en Linux siguen pendientes.
+formalization.yaml está completo y validado contra el esquema oficial fijado.
+El workflow certificacion.yml ejecuta los controles Linux en un clon limpio del SHA.
+Registrar el resultado real antes de declarar Comparator o sus núcleos aprobados.
+La presentación a Palomar y la revisión externa siguen pendientes.
 Comparator requiere Linux con bubblewrap; este equipo no tiene WSL instalado.
 No cambiar metadatos de revisión, publicación o DOI sin evidencia efectiva.
 El responsable debe autorizar los envíos públicos antes de ejecutarlos.

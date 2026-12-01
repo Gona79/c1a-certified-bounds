@@ -16,7 +16,9 @@
 - Comparator y sus núcleos independientes pendientes de ejecución en Linux.
   Este equipo no tiene WSL instalado; no se atribuye una validación no ejecutada.
 - Preflight local de fuentes y hashes completado; preflight oficial de Palomar pendiente.
-- Configuración formalization.yaml y registro Palomar pendientes.
+- formalization.yaml completado y validado contra el esquema oficial fijado.
+- GitHub Actions preparado para validar un clon Linux del commit exacto.
+- Registro Palomar y revisión externa pendientes.
 - Repositorio inicial publicado en GitHub en el commit b928f61.
 - Actualización del puente en GitHub, release, DOI y presentación a Tao pendientes.
 
