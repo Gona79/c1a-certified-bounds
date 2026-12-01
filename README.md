@@ -48,6 +48,7 @@ Las salidas reales de la nueva exportación se conservan en logs.
 - [Demostración y alcance](docs/demostracion.md).
 - [Puente con la definición oficial](docs/puente_oficial.md).
 - [Validación Linux y metadatos](docs/validacion_linux.md).
+- [Comparación fechada de cotas y PR abiertos](docs/comparacion_frontera.md).
 - [Reproducción y recursos](docs/reproduccion.md).
 - [Procedencia, créditos y asistencia de IA](PROVENANCE.md).
 - [Revisión y tareas de publicación](docs/revision.md).
