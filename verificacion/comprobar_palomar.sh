@@ -14,7 +14,7 @@ trap '[[ -z "$monitor_pid" ]] || kill "$monitor_pid" 2>/dev/null || true; rm -f 
 python3 - "$config" "$prefix" <<'PY'
 import json, pathlib, sys
 config = json.loads(pathlib.Path('comparator.json').read_text())
-config['external_kernels'] = {'nanoda': [str(pathlib.Path(sys.argv[2])/'bin/nanoda_bin')]}
+config['external_kernels'] = {'nanoda': [str(pathlib.Path('verificacion/nanoda_un_hilo.py').resolve()), str(pathlib.Path(sys.argv[2])/'bin/nanoda_bin')]}
 pathlib.Path(sys.argv[1]).write_text(json.dumps(config))
 PY
 printf '\n[etapa] Descargar cache de dependencias fijadas\n'
@@ -28,8 +28,8 @@ checker_pid=$!
   while kill -0 "$checker_pid" 2>/dev/null; do
     sleep 30
     printf '\n[diagnostico %s] procesos, segundos de CPU y memoria RSS en KiB\n' "$(date -u +%FT%TZ)"
-    ps -eo pid,ppid,etime,time,rss,comm | awk 'NR == 1 || /lake|lean|nanoda|con-ron/'
-    free -m
+    ps -eo pid,ppid,etime,time,rss,comm | awk 'NR == 1 || /lake|lean|nanoda|con-ron/' || true
+    free -m || true
   done
 ) &
 monitor_pid=$!

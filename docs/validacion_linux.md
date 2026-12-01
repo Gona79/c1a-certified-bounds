@@ -79,3 +79,18 @@ localmente en 230 segundos y permitió completar la exportación de ambos teorem
 antes de 100 segundos, según muestreo cada cinco segundos. El archivo completo
 ocupó 307359853 bytes; su hash está en `logs/exportacion_bloques.json`.
 Estos resultados justifican relanzar la ejecución Linux; no sustituyen su dictamen.
+
+## Paralelismo de NanoDa
+
+La configuración temporal conserva la exportación y los axiomas generados por
+Comparator. `nanoda_un_hilo.py` modifica únicamente `num_threads` a 1 y transmite
+sin reinterpretar el código de salida del ejecutable `nanoda_bin` del toolchain.
+No implementa otro kernel ni omite declaraciones. El proceso sigue dentro del
+sandbox de Comparator; la configuración temporal se crea en su `/tmp` aislado.
+La elección busca evitar que la comprobación paralela agote la memoria del ejecutor.
+
+En el diagnóstico local de cuatro minutos con un hilo se observaron como máximo
+3477938176 bytes de RSS. El diagnóstico se detuvo por su límite prefijado sin
+alcanzar un dictamen; no se registra como aceptación ni como rechazo. La ejecución
+Linux debe comprobar el resultado completo. La traza previa con cuatro hilos había
+alcanzado aproximadamente 12 GiB en NanoDa.
