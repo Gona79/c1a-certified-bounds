@@ -19,7 +19,9 @@
   "definicion_oficial_y_comparator": {
     "puente": "demostrado en Lean",
     "fuente_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
-    "comparator": "pendiente en Linux"
+    "comparator": "aceptado con Lean y NanoDa en Linux",
+    "evidencia": "logs/validacion_linux.json",
+    "conron": "sin dictamen: apagado del ejecutor en el control adicional"
   },
   "clase_normalizada": "P11.IsAdmissible"
 }

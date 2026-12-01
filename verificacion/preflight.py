@@ -62,7 +62,7 @@ for p in [ROOT/'README.md', ROOT/'docs/puente_oficial.md']:
                 raise RuntimeError('Enlace inexistente: '+target)
 report = dict(estado='correcto',modulos_lean=len(leans),
               archivos_congelados_conservados=protected,hashes=len(entries),
-              challenge_admisiones_deliberadas=2,comparator='pendiente en Linux')
+              challenge_admisiones_deliberadas=2,comparator='no ejecutado por este preflight; ver logs/validacion_linux.json')
 (ROOT/'logs/preflight_local.json').write_text(json.dumps(report,indent=2)+'\n',
                                            encoding='utf-8',newline='\n')
 print(json.dumps(report))

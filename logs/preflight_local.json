@@ -2,7 +2,7 @@
   "estado": "correcto",
   "modulos_lean": 32,
   "archivos_congelados_conservados": 23,
-  "hashes": 80,
+  "hashes": 81,
   "challenge_admisiones_deliberadas": 2,
-  "comparator": "pendiente en Linux"
+  "comparator": "no ejecutado por este preflight; ver logs/validacion_linux.json"
 }

@@ -17,8 +17,8 @@ python verificacion/auditar_lean.py
 
 En esta máquina se comparte temporalmente la caché existente mediante una unión
 de directorios .lake. Esa unión se excluye de Git. El clon publicado requiere
-obtener las dependencias con Lake. La reproducción desde un clon con caché
-descargada de cero queda pendiente hasta registrar una ejecución específica.
+obtener las dependencias con Lake. La reproducción Linux desde un clon sin caché local está registrada en
+`logs/validacion_linux.json`.
 
 Los tiempos y resultados de este paquete se guardan en logs. La prueba superior
 puede consumir varios GB de memoria y varios minutos. Las mediciones anteriores
@@ -47,7 +47,9 @@ fijado y bubblewrap disponibles. El comando preparado es:
 bash verificacion/comprobar_palomar.sh
 ```
 
-El script exige una caché inicialmente ausente y registra los núcleos empaquetados
-NanoDa y con-ron en una configuración temporal. Todavía no se ejecutó en Linux.
-No equivale a un registro Palomar; formalization.yaml y la revisión externa siguen
-pendientes. No se creó una CI con estado de éxito sin haberla ejecutado.
+El script exige una caché inicialmente ausente y ejecuta Comparator con Lean y
+NanoDa. Ambos aceptaron las dos cotas en Linux para la revisión `4154908`.
+La evidencia y las limitaciones están en [validación Linux](validacion_linux.md).
+El diagnóstico adicional con-ron se ejecuta por separado y todavía no tiene
+veredicto. Los metadatos están preparados; la revisión humana y el registro
+Palomar siguen pendientes.

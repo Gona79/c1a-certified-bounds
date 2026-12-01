@@ -68,6 +68,7 @@ y `Quot.sound`; las salidas están en `logs/build_puente.log`,
 Challenge solo importa Mathlib y contiene dos admisiones deliberadas de los enunciados.
 Solution no importa Challenge y sus pruebas no dependen de dichas admisiones.
 `comparator.json` nombra los dos teoremas; no hay huecos de definición.
-Comparator, sus núcleos independientes, la reproducción con caché descargada desde cero
-y la revisión externa están pendientes. Comparator requiere Linux y bubblewrap;
-este equipo Windows no dispone de WSL instalado.
+Comparator aceptó ambas cotas con Lean y NanoDa en Linux para la revisión
+`4154908`, desde un clon sin caché local. Véase la [evidencia](validacion_linux.md).
+El diagnóstico adicional con-ron no obtuvo un veredicto antes del cierre del
+entorno. La revisión humana y el registro Palomar siguen pendientes.

@@ -22,4 +22,6 @@ con la integral continua usada por `P11.IsAdmissible`.
 Los enunciados locales se conservan como `normalized_lower_bound` y
 `normalized_upper_bound`. El cambio de escala, los cuantificadores L² y las
 condiciones de los supremos se prueban en los módulos del
-[puente oficial](puente_oficial.md). Comparator y la revisión externa siguen pendientes.
+[puente oficial](puente_oficial.md). Comparator aceptó ambas cotas con Lean y NanoDa en Linux; la
+[evidencia](validacion_linux.md) distingue esa aceptación de la revisión humana
+y del registro externo, todavía pendientes.

@@ -11,6 +11,7 @@ timeout 5m bwrap --die-with-parent --unshare-net --ro-bind / / --dev /dev --proc
   > "$export_path"
 sha256sum "$export_path"
 printf '\n[etapa] con-ron informativo, aislado y sin red\n'
+ulimit -v 8388608
 set +e
 timeout 8m bwrap --die-with-parent --unshare-net --ro-bind / / --dev /dev --proc /proc \
   --chdir "$PWD" "$prefix/bin/con-ron" "$export_path" > logs/conron.out 2> logs/conron.err

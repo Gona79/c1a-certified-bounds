@@ -13,14 +13,16 @@
 - Puente con la definición oficial `Constant1a.C1a` completado para ambas cotas.
 - Dos teoremas oficiales compilados sin advertencias y con los tres axiomas estándar.
 - `Challenge.lean` independiente y configuración `comparator.json` preparados.
-- Comparator y sus núcleos independientes pendientes de ejecución en Linux.
-  Este equipo no tiene WSL instalado; no se atribuye una validación no ejecutada.
+- Comparator aceptó ambos teoremas con Lean y NanoDa en Linux, en la revisión
+  4154908628474d2014d913cd636b95636c336b87. Evidencia en logs/validacion_linux.json.
+- El ejecutor se apagó durante con-ron después de ese éxito; con-ron sigue sin dictamen.
+  Se separó su ejecución manual para conservar por separado los estados de cada control.
 - Preflight local de fuentes y hashes completado; preflight oficial de Palomar pendiente.
 - formalization.yaml completado y validado contra el esquema oficial fijado.
 - GitHub Actions preparado para validar un clon Linux del commit exacto.
 - Registro Palomar y revisión externa pendientes.
 - Repositorio inicial publicado en GitHub en el commit b928f61.
-- Actualización del puente en GitHub, release, DOI y presentación a Tao pendientes.
+- Puente y metadatos publicados en la rama de trabajo; release, DOI y presentación a Tao pendientes.
 
 La comparación bibliográfica del 30 de noviembre de 2026 usa como referencia
 inferior 1.3115 reportada por Akhtyamov y como superior la fracción de Kirschenman

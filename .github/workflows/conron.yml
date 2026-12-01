@@ -1,0 +1,56 @@
+name: Diagnóstico adicional con-ron
+
+on:
+  workflow_dispatch:
+    inputs:
+      revision:
+        description: SHA completo de la revisión pública que se desea comprobar
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  conron:
+    name: Control adicional sin atribuir aceptación ante falta de recursos
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Validar SHA solicitado
+        env:
+          REVISION: ${{ inputs.revision }}
+        run: python3 -c 'import os,re; assert re.fullmatch("[0-9a-f]{40}",os.environ["REVISION"])'
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ inputs.revision }}
+          persist-credentials: false
+      - name: Preparar aislamiento
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+          use-mathlib-cache: false
+          use-github-cache: false
+      - name: Reconstruir el snapshot seleccionado
+        run: |
+          timeout 8m lake exe cache get
+          timeout 12m lake build Solution
+      - name: Intentar con-ron con límites explícitos
+        shell: bash
+        run: |
+          set -euo pipefail
+          ulimit -v 8388608
+          bash verificacion/diagnosticar_conron.sh 2>&1 | tee logs/conron_diagnostico.log
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: conron-${{ inputs.revision }}
+          path: logs/conron*
+          if-no-files-found: warn

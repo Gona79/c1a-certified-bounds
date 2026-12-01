@@ -3,7 +3,7 @@
 [![Lean](https://img.shields.io/badge/Lean-4.37.0--rc1-blue)](lean-toolchain)
 [![Mathlib](https://img.shields.io/badge/Mathlib-31ce06ea-blue)](lake-manifest.json)
 [![Licencias](https://img.shields.io/badge/licencias-MIT_y_Apache--2.0-green)](THIRD_PARTY_NOTICES.md)
-[![Estado](https://img.shields.io/badge/estado-puente_formal_verificado-blue)](docs/revision.md)
+[![Estado](https://img.shields.io/badge/estado-Lean_y_NanoDa_verificados-blue)](docs/revision.md)
 
 Demostraciones en Lean 4, certificados exactos y procedimientos reproducibles
 para dos cotas de autoconvolución de densidades no negativas de masa uno.
@@ -19,8 +19,10 @@ formalmente con la definición oficial de C1a.
 Los enunciados públicos `C1aBounds.lower_bound` y `C1aBounds.upper_bound`
 están en [Solution.lean](Solution.lean) y demuestran las cotas directamente
 sobre `Constant1a.C1a`. El [puente formal](docs/puente_oficial.md) documenta la
-definición fijada y sus hipótesis. Comparator y la revisión externa siguen
-pendientes; véase [docs/revision.md](docs/revision.md).
+definición fijada y sus hipótesis. Comparator aceptó ambas cotas con Lean y NanoDa
+en Linux. La [evidencia](logs/validacion_linux.json) distingue ese éxito del apagado
+posterior durante con-ron. El registro Palomar y la revisión humana externa siguen
+pendientes.
 
 ## Reproducir los resultados
 

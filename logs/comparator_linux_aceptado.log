@@ -1,0 +1,8 @@
+2026-12-01T13:34:17.8920995Z Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, C1aBounds.lower_bound, C1aBounds.upper_bound, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+2026-12-01T13:42:11.9085283Z nanoda kernel accepts the solution
+2026-12-01T13:47:13.4423363Z Lean default kernel accepts the solution
+2026-12-01T13:47:13.4424691Z Your solution is okay!
+2026-12-01T13:47:13.4734751Z [resultado] Comparator obligatorio: codigo 0
+2026-12-01T13:48:22.8455747Z 2ca0fb9f72af834280742996cd3867b9481b843733b4a335815045ac91b40ec1  /home/runner/work/_temp/c1a-limpio/.lake/conron-export.ndjson
+2026-12-01T13:52:46.5993302Z ##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.
+2026-12-01T13:52:46.5997015Z ##[error]Process completed with exit code 143.

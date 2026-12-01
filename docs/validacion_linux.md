@@ -1,49 +1,82 @@
 # Validación reproducible en Linux
 
-El workflow `.github/workflows/certificacion.yml` ejecuta dos trabajos independientes
-sobre el SHA de GitHub, sin publicar resultados en Tao, Palomar o Zenodo.
+## Resultados obtenidos
+
+Comparator aceptó los dos teoremas oficiales de `Solution.lean` con NanoDa y con
+el kernel de Lean en la revisión `4154908628474d2014d913cd636b95636c336b87`.
+La [ejecución 46655764729](https://github.com/Gona79/c1a-certified-bounds/actions/runs/46655764729)
+registró aceptación de NanoDa a las 13:42:11 UTC y de Lean a las 13:47:13 UTC del
+1 de diciembre de 2026. El paso obligatorio terminó con código 0.
+
+Después, a las 13:52:46 UTC, el ejecutor recibió una señal de apagado durante
+el diagnóstico adicional de con-ron. El job completo terminó en fallo; no se
+oculta ese estado ni se atribuye aceptación a con-ron. Los dictámenes, la revisión,
+el hash de exportación y el fallo posterior se conservan en
+`logs/validacion_linux.json` y `logs/comparator_linux_aceptado.log`.
+
+Estos controles no constituyen registro Palomar, evaluación editorial favorable,
+revisión humana externa ni DOI. Esas etapas siguen pendientes.
+
+## Workflow obligatorio
+
+`.github/workflows/certificacion.yml` ejecuta dos trabajos independientes sobre
+el SHA exacto: metadatos y certificados; Comparator con Lean y NanoDa.
 Las acciones externas se fijan a commits completos.
 
-## Metadatos y certificados
+El primer trabajo usa Python 3.13 y dependencias fijadas en requirements.txt y
+requirements-validacion.txt. Valida formalization.yaml contra el esquema v0.4
+fijado por commit y SHA-256 en verificacion/esquema_metadatos.json, comprueba
+fuentes y hashes y ejecuta los verificadores exactos y nueve controles negativos.
+La validación del esquema no sustituye el preflight oficial de Palomar.
 
-Se usa Python 3.13 y las dependencias fijadas en `requirements.txt` y
-`requirements-validacion.txt`. `validar_metadatos.py` valida formalization.yaml
-contra el esquema v0.4 fijado por URL, commit y SHA-256 en
-`verificacion/esquema_metadatos.json`, y aplica controles semánticos locales.
-Esto no sustituye el preflight ni la evaluación editorial de Palomar.
+El segundo instala el toolchain fijado y bubblewrap en un ejecutor desechable.
+Crea un clon Git del SHA exacto, inicialmente sin `.lake`, y solo entonces obtiene
+la caché de las dependencias fijadas. No copia artefactos del laboratorio Windows.
+El proyecto y la prueba se evalúan en el sandbox de Comparator.
 
-Se verifican la fidelidad de la definición oficial, los hashes, la conservación de
-fuentes originales y los límites de los módulos. Después se ejecutan los dos
-verificadores inferiores, Kronecker, NTT/CRT y los nueve controles negativos.
-Las salidas se conservan como artefactos asociados al SHA.
+El workflow completo tiene un máximo de 45 minutos. La descarga de caché tiene
+un límite de 10 minutos y Comparator uno de 30. Cada 30 segundos se publican
+proceso, tiempo de CPU y memoria; una terminal virtual permite mostrar las etapas
+sin retener los mensajes de progreso. Los logs se conservan incluso si falla.
 
-## Comparator y núcleos independientes
+Challenge solo importa Mathlib y contiene dos admisiones deliberadas de los
+enunciados. Solution no importa Challenge. Las pruebas finales solo admiten
+propext, Classical.choice y Quot.sound.
 
-El segundo trabajo instala el toolchain fijado y bubblewrap. Usa un ejecutor Linux
-desechable con memoria de intercambio adicional; no modifica el equipo del responsable.
-Se crea otro clon Git del SHA exacto, inicialmente sin `.lake`. Solo entonces se
-obtiene la caché de las dependencias fijadas, siguiendo el procedimiento del starter
-oficial. Los artefactos del laboratorio Windows no se copian.
+## Exportación por bloques y recursos
 
-`verificacion/comprobar_palomar.sh` ejecuta Comparator con Lean y NanoDa obligatorios,
-sin desactivar el aislamiento. Un segundo paso intenta con-ron sobre una exportación
-adicional de los mismos teoremas, con red deshabilitada y sistema de archivos de solo
-lectura. Siguiendo la política de Palomar, un límite de soporte o combustible conocido
-se registra como `declined`, nunca como aceptación. Un rechazo, resultado ambiguo o
-error desconocido bloquea el control. El informe queda en `logs/conron.json`.
-Los dos teoremas anunciados se cotejan con Challenge. Las dos admisiones deliberadas
-del desafío no pertenecen a la solución probada.
+La ejecución inicial 46557887738 fue cancelada al alcanzar dos horas sin dictamen
+de Comparator. La representación superior se cambió a bloques de hasta 4096 bytes,
+unidos por sumas y Nat.shiftLeft. Se conservan binario, alturas, masa, pico y
+cuatro comprobaciones decide +kernel. La compilación completa pasó en 230 segundos.
+La exportación terminó antes de 100 segundos por muestreo cada cinco segundos,
+con 307359853 bytes; el hash está en logs/exportacion_bloques.json.
+La exportación Linux coincide con ese mismo hash.
 
-El trabajo completo tiene un máximo de 55 minutos y Comparator tiene un plazo
-propio de 30 minutos. La caché y el control adicional tienen límites separados.
-Cada 30 segundos se publican proceso, tiempo de CPU y memoria; las etapas de
-Comparator se muestran con salida de terminal sin retener su progreso en un buffer. Una descarga, un límite de recursos o un
-fallo de infraestructura no se registra como prueba aceptada ni como refutación.
-El log completo se conserva incluso si falla el trabajo.
+NanoDa se ejecuta con un hilo. El wrapper nanoda_un_hilo.py cambia únicamente
+num_threads, conserva la exportación y los axiomas de la configuración generada
+por Comparator y transmite el código de salida real del binario del toolchain.
+No implementa otro kernel ni omite declaraciones. La configuración temporal se
+crea en el /tmp aislado del sandbox. El diagnóstico local previo fue detenido
+por un límite de cuatro minutos sin dictamen; no se usa como aceptación.
 
-## Ejecución manual en un equipo Linux
+## Con-ron separado
 
-Desde un clon nuevo del commit que se desea comprobar, con elan y bubblewrap instalados:
+`.github/workflows/conron.yml` es manual y recibe un SHA completo de 40 caracteres.
+Reconstruye el snapshot y ejecuta el diagnóstico adicional sin red y con archivos
+de solo lectura, límite de ocho minutos para el checker y 8 GiB de espacio virtual.
+Los límites de memoria protegen el ejecutor; no convierten una interrupción en éxito.
+
+El informe distingue accepted, declined, rejected y error. Solo acepta como declined
+los límites de soporte o combustible reconocidos por la política de Palomar;
+rechazos, resultados ambiguos, errores desconocidos y timeouts bloquean ese control.
+La falta de dictamen nunca se publica como aceptación. La separación evita que
+una interrupción adicional borre el estado de los controles obligatorios.
+Palomar ejecutará sus propias comprobaciones y su propio diagnóstico adicional.
+
+## Reproducción manual
+
+Desde un clon nuevo en Linux, con elan y bubblewrap disponibles:
 
 ```bash
 python3 -m pip install -r requirements.txt -r requirements-validacion.txt
@@ -53,44 +86,9 @@ python3 verificacion/preflight.py
 bash verificacion/comprobar_palomar.sh
 ```
 
-## Estado
-
-La [ejecución inicial](https://github.com/Gona79/c1a-certified-bounds/actions/runs/46557887738)
-validó metadatos, certificados y controles negativos y compiló Solution, pero fue
-cancelada a las dos horas sin dictamen de Comparator. La nueva representación en
-bloques y los diagnósticos se validan antes de relanzar; no se reutiliza aquella
-cancelación como prueba de aceptación.
-No se declara todavía una aceptación de Comparator, registro Palomar, revisión
-humana externa ni DOI para esta versión.
-
 Fuentes operativas:
 
 - https://palomar-registry.org/how-to-submit
 - https://github.com/PalomarRegistry/PalomarTemplate
+- https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md
 - https://github.com/mathlib-initiative/formalization.yaml
-
-La distinción entre Lean/NanoDa obligatorios y con-ron informativo está descrita en
-https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md.
-
-## Corrección posterior al límite de dos horas
-
-La representación por bloques de hasta 4096 bytes compiló las pruebas completas
-localmente en 230 segundos y permitió completar la exportación de ambos teoremas
-antes de 100 segundos, según muestreo cada cinco segundos. El archivo completo
-ocupó 307359853 bytes; su hash está en `logs/exportacion_bloques.json`.
-Estos resultados justifican relanzar la ejecución Linux; no sustituyen su dictamen.
-
-## Paralelismo de NanoDa
-
-La configuración temporal conserva la exportación y los axiomas generados por
-Comparator. `nanoda_un_hilo.py` modifica únicamente `num_threads` a 1 y transmite
-sin reinterpretar el código de salida del ejecutable `nanoda_bin` del toolchain.
-No implementa otro kernel ni omite declaraciones. El proceso sigue dentro del
-sandbox de Comparator; la configuración temporal se crea en su `/tmp` aislado.
-La elección busca evitar que la comprobación paralela agote la memoria del ejecutor.
-
-En el diagnóstico local de cuatro minutos con un hilo se observaron como máximo
-3477938176 bytes de RSS. El diagnóstico se detuvo por su límite prefijado sin
-alcanzar un dictamen; no se registra como aceptación ni como rechazo. La ejecución
-Linux debe comprobar el resultado completo. La traza previa con cuatro hilos había
-alcanzado aproximadamente 12 GiB en NanoDa.

@@ -118,9 +118,10 @@ fidelity:
 review:
   status: self-assessed
   reviewers: []
-  notes: Compilación y auditoría local del kernel de Lean completadas con tres axiomas estándar. Comparator
-    en Linux y revisión humana externa pendientes; no existe todavía identificador Palomar ni DOI
-    de esta versión.
+  notes: Comparator aceptó ambos teoremas con Lean y NanoDa en Linux en el commit 4154908628474d2014d913cd636b95636c336b87;
+    evidencia en logs/validacion_linux.json. El job global terminó en fallo porque el ejecutor se
+    apagó durante con-ron, que sigue sin dictamen. Esto no es revisión humana externa ni registro
+    Palomar. No existe DOI de esta versión.
 alignment:
   namespace: C1aBounds
   statements:
