@@ -13,7 +13,7 @@ public import C1aBounds.TestigoCuadrado
 # Comprobación de la instancia superior de frontera
 
 `certificados/superior.bin` contiene el binario de alturas en base 2^112.
-El elaborador solo construye un literal natural con esos bytes.
+El elaborador construye bloques naturales de hasta 4096 bytes, unidos por sumas y desplazamientos.
 Las desigualdades del literal se comprueban en el kernel.
 -/
 
@@ -33,12 +33,25 @@ private meta def readPacked (bytes : ByteArray) : ℕ → ℕ → ℕ → ℕ
       readPacked bytes fuel start half +
         (readPacked bytes fuel (start + half) (len - half) <<< (8 * half))
 
+private meta def readPackedExpr (bytes : ByteArray) : Nat -> Nat -> Nat -> Expr
+  | 0, _, _ => mkNatLit 0
+  | fuel + 1, start, len =>
+    if len <= 4096 then
+      mkNatLit (readPacked bytes 24 start len)
+    else
+      let half := len / 2
+      mkApp2 (mkConst ``Nat.add)
+        (readPackedExpr bytes fuel start half)
+        (mkApp2 (mkConst ``Nat.shiftLeft)
+          (readPackedExpr bytes fuel (start + half) (len - half))
+          (mkNatLit (8 * half)))
+
 elab "p12_packed_witness" : term => do
   let path := "certificados/superior.bin"
   let bytes ← IO.FS.readBinFile path
   if bytes.size != 14 * 262144 then
     throwError "Longitud incorrecta del testigo empaquetado"
-  return mkNatLit (readPacked bytes 24 0 bytes.size)
+  return readPackedExpr bytes 24 0 bytes.size
 
 private noncomputable def packed : ℕ := p12_packed_witness
 private def base : ℕ := 2 ^ 112

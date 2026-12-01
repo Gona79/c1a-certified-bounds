@@ -1,0 +1,12 @@
+{
+  "run_id": 46557887738,
+  "sha": "283a18df79660fd3ed84f29a807db6eb535be41d",
+  "url": "https://github.com/Gona79/c1a-certified-bounds/actions/runs/46557887738",
+  "certificados": "success",
+  "compilacion_solution": "success",
+  "comparator": "sin dictamen",
+  "conclusion": "cancelled",
+  "ultimo_build_utc": "2026-12-01T02:13:22Z",
+  "cancelacion_utc": "2026-12-01T04:01:38Z",
+  "limite_job_minutos": 120
+}

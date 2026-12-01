@@ -40,6 +40,7 @@ jobs:
         run: python -m pip install -r requirements.txt -r requirements-validacion.txt
       - name: Validar metadatos y fuentes
         run: |
+          python -m unittest discover -s verificacion -p "test_*.py"
           python verificacion/validar_metadatos.py
           python verificacion/verificar_definicion_oficial.py --fetch
           python verificacion/preflight.py
@@ -57,9 +58,9 @@ jobs:
           if-no-files-found: error
 
   comparator:
-    name: Comparator, NanoDa y con-ron en clon limpio
+    name: Comparator Lean y NanoDa; diagnostico con-ron
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -93,9 +94,18 @@ jobs:
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test ! -e .lake
           bash verificacion/comprobar_palomar.sh 2>&1 | tee "$RUNNER_TEMP/comparator.log"
+      - name: Control con-ron informativo segun la politica de Palomar
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/c1a-limpio"
+          bash verificacion/diagnosticar_conron.sh 2>&1 | tee "$RUNNER_TEMP/conron.log"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
           name: comparator-${{ github.sha }}
-          path: ${{ runner.temp }}/comparator.log
+          path: |
+            ${{ runner.temp }}/comparator.log
+            ${{ runner.temp }}/conron.log
+            ${{ runner.temp }}/c1a-limpio/logs/conron.*
           if-no-files-found: warn

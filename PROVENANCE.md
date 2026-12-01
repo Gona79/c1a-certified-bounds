@@ -41,3 +41,13 @@ Las fechas de autor son evidencia del historial Git, no fechas de publicación.
 - https://github.com/willk30/optimization-certificates/tree/c1ead4cfdde623a57d3a60f8b8abe56337095927/c1a-upper
 - https://github.com/akhtyamovpavel/c1a-lower-bound-lean4
 - https://github.com/Aetheioai/c1a-lower-bound-13113
+
+## Serialización por bloques
+
+Tras la ejecución Linux inicial cancelada al alcanzar dos horas, el término natural
+superior se representa como bloques de hasta 4096 bytes, unidos por sumas y
+`Nat.shiftLeft`. El binario, las alturas, la masa, el pico y las cuatro comprobaciones
+`decide +kernel` se conservan. La compilación completa de esa representación pasó
+localmente en 230 segundos (`logs/build_bloques_4096.log`). El cambio evita pedir al
+exportador una única conversión decimal de aproximadamente 29 millones de bits.
+No agrega axiomas ni sustituye las comprobaciones por resultados de Python.

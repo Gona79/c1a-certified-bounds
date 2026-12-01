@@ -25,12 +25,19 @@ Se crea otro clon Git del SHA exacto, inicialmente sin `.lake`. Solo entonces se
 obtiene la caché de las dependencias fijadas, siguiendo el procedimiento del starter
 oficial. Los artefactos del laboratorio Windows no se copian.
 
-`verificacion/comprobar_palomar.sh` configura temporalmente NanoDa y con-ron,
-los ejecutables del mismo toolchain, y ejecuta Comparator sin desactivar su aislamiento.
+`verificacion/comprobar_palomar.sh` ejecuta Comparator con Lean y NanoDa obligatorios,
+sin desactivar el aislamiento. Un segundo paso intenta con-ron sobre una exportación
+adicional de los mismos teoremas, con red deshabilitada y sistema de archivos de solo
+lectura. Siguiendo la política de Palomar, un límite de soporte o combustible conocido
+se registra como `declined`, nunca como aceptación. Un rechazo, resultado ambiguo o
+error desconocido bloquea el control. El informe queda en `logs/conron.json`.
 Los dos teoremas anunciados se cotejan con Challenge. Las dos admisiones deliberadas
 del desafío no pertenecen a la solución probada.
 
-El timeout de Comparator es de 120 minutos. Una descarga, un límite de recursos o un
+El trabajo completo tiene un máximo de 55 minutos y Comparator tiene un plazo
+propio de 30 minutos. La caché y el control adicional tienen límites separados.
+Cada 30 segundos se publican proceso, tiempo de CPU y memoria; las etapas de
+Comparator se muestran con salida de terminal sin retener su progreso en un buffer. Una descarga, un límite de recursos o un
 fallo de infraestructura no se registra como prueba aceptada ni como refutación.
 El log completo se conserva incluso si falla el trabajo.
 
@@ -48,8 +55,11 @@ bash verificacion/comprobar_palomar.sh
 
 ## Estado
 
-Configuración y metadatos preparados y comprobados localmente. El resultado de la
-primera ejecución Linux se registrará mediante su URL, SHA, trabajos y artefactos.
+La [ejecución inicial](https://github.com/Gona79/c1a-certified-bounds/actions/runs/46557887738)
+validó metadatos, certificados y controles negativos y compiló Solution, pero fue
+cancelada a las dos horas sin dictamen de Comparator. La nueva representación en
+bloques y los diagnósticos se validan antes de relanzar; no se reutiliza aquella
+cancelación como prueba de aceptación.
 No se declara todavía una aceptación de Comparator, registro Palomar, revisión
 humana externa ni DOI para esta versión.
 
@@ -58,3 +68,14 @@ Fuentes operativas:
 - https://palomar-registry.org/how-to-submit
 - https://github.com/PalomarRegistry/PalomarTemplate
 - https://github.com/mathlib-initiative/formalization.yaml
+
+La distinción entre Lean/NanoDa obligatorios y con-ron informativo está descrita en
+https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md.
+
+## Corrección posterior al límite de dos horas
+
+La representación por bloques de hasta 4096 bytes compiló las pruebas completas
+localmente en 230 segundos y permitió completar la exportación de ambos teoremas
+antes de 100 segundos, según muestreo cada cinco segundos. El archivo completo
+ocupó 307359853 bytes; su hash está en `logs/exportacion_bloques.json`.
+Estos resultados justifican relanzar la ejecución Linux; no sustituyen su dictamen.
